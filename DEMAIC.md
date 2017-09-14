@@ -3,12 +3,24 @@
    Com o auxílio de um "Project Charter" cria-se uma visão de alto nível do processo que 	ajuda a entender as necessidades dos clientes do processo.
 
  * Definir o problema atraves da declaração do problema:
+    * Confirmar que o processo está causando problmas:
+      <p>Nessa fase a equipe deve ter acesso a dados existentes para, após o refinamento dos mesmos, mostrar a existência de uma <i>issue</i>.</p>
+    * Confirmar que é um problema de alto nível e irá causar um grande impacto:
+      <p>Aqui o time deve fazer uma "declaração do problema" que deve conter 3 pontos, sendo eles:</p>
+      * Gravidade: quão grande é o problema, mostrar atraves dos dados, em porcentagens de erros por exemplos;
+      * Impacto no negócio: qual o impacto no negócio, mostrando o por que solucionar o problema pode trazer ou o que a não solução dele pode causar;
+      * Area especifica: quais os envolvidos nesse problema.  
+
+    * Confirmar disponibilidade dos recursos:
+      <p>Existem pessoas relacionadas ao problema que possuem diponibilidade para solucionar essa <i>issue</i>? Alguém em posição de liderança gostaria de ver o problema solucionado? Aqui é importante ter algum líder que tem ligação com o projeto, os outros membros da equipe podem vir de diversas areas.</p>
 
  * Definir a meta atraves da declaração da meta:
-
+   <p>A "declaração da meta" deve ser uma reflexão direta da "declaração do problema". Exemplo: 10% das entregas estão atrasadas, então a meta deve ser reduzir em 5% esse atraso.</p>
+   
  * Definir o processo atraves do mapeamento do processo:
 
  * Definir os requisitos do cliente:
+   <p>Entrar em contato com o cliente, tanto interno quanto externo, para entender melhor os requisitos do processo. Após a entrevista o time deve traduzir as informações em requisitos mensuraveis que vão dar ao time uma ideia de como melhorar o processo ou solucionar o problema.</p>
 
 ##### Medir:
  * <b>Objetivo</b>: mepear o problema atual.
