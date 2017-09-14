@@ -1,4 +1,4 @@
-##### Definir:
+#### Definir:
  * <b>Objetivo</b>: definir o problema existente.
    Com o auxílio de um "Project Charter" cria-se uma visão de alto nível do processo que 	ajuda a entender as necessidades dos clientes do processo.
 
@@ -22,14 +22,14 @@
  * Definir os requisitos do cliente:
    <p>Entrar em contato com o cliente, tanto interno quanto externo, para entender melhor os requisitos do processo. Após a entrevista o time deve traduzir as informações em requisitos mensuraveis que vão dar ao time uma ideia de como melhorar o processo ou solucionar o problema.</p>
 
-##### Medir:
+#### Medir:
  * <b>Objetivo</b>: mepear o problema atual.
 
-##### Analisar:
+#### Analisar:
  * <b>Objetivo</b>: identificar as causas do problema.
 
-##### Melhorar:
+#### Melhorar:
  * <b>Objetivo</b>: implementar e verificar a solução.
 
-##### Controlar:
+#### Controlar:
  * <b>Objetivo</b>: manter a solução.
