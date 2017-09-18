@@ -9,7 +9,8 @@
       <p>Nessa fase a equipe deve ter acesso a dados existentes para, após o refinamento dos mesmos, mostrar a existência de uma <i>issue</i>.</p>
     * Confirme que é um problema de alto nível e irá causar um grande impacto:
       <p>Aqui o time deve fazer uma "declaração do problema" que deve conter 3 pontos, sendo eles:</p>
-      >* Gravidade: quão grande é o problema, mostrar atraves dos dados, em porcentagens de erros por exemplos;
+      
+      * Gravidade: quão grande é o problema, mostrar atraves dos dados, em porcentagens de erros por exemplos;
       * Impacto no negócio: qual o impacto no negócio, mostrando o por que solucionar o problema pode trazer ou o que a não solução dele pode causar;
       * Area especifica: quais os envolvidos nesse problema.  
 
