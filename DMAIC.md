@@ -2,7 +2,7 @@
  * <b>Objetivo</b>: definir o problema existente.
 
 #### Passo-a-Passo
- * Defina o problema:<p>Com o auxílio de um "Project Charter" cria-se uma visão de alto nível do processo que 	ajuda a entender as necessidades dos clientes do processo.</p>
+ * Defina o problema:<p>Com o auxílio de um "Termo de Abertura do Projeto" cria-se uma visão de alto nível do processo que 	ajuda a entender as necessidades dos clientes do processo.</p>
 
  * Definir o problema atraves da declaração do problema:
     * Confirme que o processo está causando problmas:
@@ -36,7 +36,7 @@
 
 * Garanta a confiabilidade dos dados:<p>Ao definir, testar e refinar as medições feitas durante o projeto, o time deve estar apto a tomar decisões ou "sondar" informações. Isso acarreta em decisões baseadas em fatos e dados, ao inves de deciões tomadas com base em suposições e opiniões.</p>
 
-* Atualize o "Project Charter":<p>Assim que o time conduzir sua primeira coleta de dados, terão mais detalhes sobre a performance do projeto, as possíveis causas e possíveis metas. Esses dados são incorporados ao "Charter" para dar mais precisão a <i>issue</i>.</p>
+* Atualize o Termo de Abertura do Projeto:<p>Assim que o time conduzir sua primeira coleta de dados, terão mais detalhes sobre a performance do projeto, as possíveis causas e possíveis metas. Esses dados são incorporados ao "Charter" para dar mais precisão a <i>issue</i>.</p>
 
 #### Analisar:
  * <b>Objetivo</b>: identificar as causas do problema.
@@ -46,11 +46,15 @@
 
 * Examine o processo de perto:<p> Depois de criar, analisar e exeminar de perto o mapa de processo que foi criado na Fase de Medição a equipe poderá listar pontos fracos ou preocupantes no processo. Assim o time pode determinar o valor de cada etapa fazendo a Análise  de Processos,
 que consiste em:</p>
->* Análise do Time:
- * Análise de Valor Agregado:
- * Mapeamento de Fluxo de Valor:
+>* Análise do Time: tem foco no tempo real que está sendo gasto no processo <i>versus</i> o tempo gasto na espera. O que as equipes descobrem é que, enquanto as pessoas estão 99% ocupadas, "coisas" estão 99% ociosas.
+ * Análise de Valor Agregado: acrescenta outra dimensão de descoberta, observando o processo at avés dos olhos do cliente para descobrir o custo de fazer negócios.  * Mapeamento de Fluxo de Valor: combina dados do processo com um mapa do valor agregado. Isso gera passos para ajudar a determinar onde solucionar os problemas.
+* Inspecione visualmente os dados: <p>Após a coleta de dados, a equipe poderá exibir os dados usando gráficos para indicações visuais de problemas no processo. A transformação dos números em imagens permite que a equipe comunique facilmente suas descobertas à liderança e outros participantes do processo.</p>
 
+* Faça um <i>brainstorming</i> sobre a causa potencial do problema:<p> As equipes são capazes de desenvolver teorias em torno de possíveis causas do problema por fazendo um <i>brainstorming</i>. Ao usar uma ferramenta chamada "Diagrama Causa e Efeito", as equipes são capazes de realizar um <i>brainstorming</i> estruturado que possa ajudá-los a diminuir aos poucos as causas de perda de tempo, defeitos e desperdícios no processo.</p>
 
+* Verifique a causa do problema:<p>Antes de passar para a próxima fase (Melhorar), a equipe deve confirmar a causa raiz  do problema, verificando seus dados através de análise de processo, análise dos  dados, observação de processos e análise comparativa.</p>
+
+* Atualize o Termo de Abertura do Projeto:
 #### Melhorar:
  * <b>Objetivo</b>: implementar e verificar a solução.
 
