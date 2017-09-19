@@ -5,7 +5,7 @@
 
 # Ver & Val
 
-- [Roadmap](https://www.smartapp.com/gantterforgoogledrive/index.html?target=drive&folder=0AHwSBC_acUqiUk9PVA)
+- [Roadmap](https://drive.google.com/file/d/0B3wSBC_acUqiRmN1QjRDZzBjUmc/view?usp=sharing)
 - [Planejamento Estratégico]()
 - [Plano de Qualidade]()
 - [Descrição dos Casos de Testes]()
