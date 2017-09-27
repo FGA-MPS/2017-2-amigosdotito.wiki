@@ -5,6 +5,7 @@
 |Nome|Github|Email|
 |:--:|:--:|:--:|
 |Elmar Roberto|@ElmarRoberto|elmarcfilho@gmail.com|
+|Maria Carolina|@carolinaferreira|carol.mf14@gmail.com|
 
 ### 2. Tema
 
