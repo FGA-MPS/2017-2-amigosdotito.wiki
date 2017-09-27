@@ -2,7 +2,7 @@
 
 - [Cronograma](https://docs.google.com/spreadsheets/d/1sQm_h76XONkKAMEPlonAADbMs8c99mvz4hRoR3HjBB4/edit?usp=sharing)
 - [EAP](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/EAP)
-
+- [DMAIC](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/DMAIC)
 # Ver & Val
 
 - [Roadmap](https://drive.google.com/file/d/0B3wSBC_acUqiRmN1QjRDZzBjUmc/view?usp=sharing)
