@@ -1,1 +1,0 @@
-### Responsáveis: Elmar e Danilo
