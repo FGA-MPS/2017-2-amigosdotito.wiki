@@ -5,8 +5,12 @@
 |Nome|Github|Email|
 |:--:|:--:|:--:|
 |Cecilia Dib|@ceciliadib|ceciliabessa@hotmail.com|
+|Danilo Barros|@danilobarros|dan.b412@gmail.com|
 |Elmar Roberto|@ElmarRoberto|elmarcfilho@gmail.com|
 |Maria Carolina|@carolinaferreira|carol.mf14@gmail.com|
+|Rafael Akiyoshi|@rafael.akiyoshi|rafah94@hotmail.com|
+|Thiago Moreira|@thiagocmoreira|thiago.cmoreira@yahoo.com.br|
+|Vitor Bertulucci|@vitorbertulucci|vitorbertulucci@gmail.com|
 
 ### 2. Tema
 
