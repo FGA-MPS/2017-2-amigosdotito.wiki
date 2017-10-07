@@ -56,11 +56,11 @@
 
 ## 6. Limites do Processo
 
-<p align="justify"> &emsp;&emsp; A presente proposta de melhoria será aplicada apenas até o fim da matéria de Melhoria de Processo de <i>Software</i> e sendo um empresa bem resistente a seguência correta de um processo de trabalho, possivelmente será difícil seguir perfeitamente a aplicação das melhorias.</p>
+<p align="justify"> &emsp;&emsp; A presente proposta de melhoria será aplicada apenas até o fim da matéria de Melhoria de Processo de <i>Software</i> e sendo uma empresa com um alto nível de mutabilidade em sua estrutura e processo de trabalho, possivelmente será difícil seguir perfeitamente a aplicação das melhorias.</p>
 
 ## 7. Resumo do cronograma
 
-<p align="justify"> &emsp;&emsp; O cronograma seguirá dentro do padrão de trabalho do DMAIC, inicialmente foi construído uma EAP e um Roadmap para guiar e nivelar a visão do grupo sobre o projeto, logo em seguida veio este presente artefato e em sequência serão montados o Plano Estratégico, Plano de Qualidade e o Planejamento de Testes com seus processos de Ver & Val sobre o produto concreto e seus artefatos. Após a fase de definição, todas as atividades seguintes ainda serão planejadas sendo elas, medição, análise, melhora e controle.</p>
+<p align="justify"> &emsp;&emsp; O cronograma seguirá dentro do padrão de trabalho do DMAIC, inicialmente foi construído uma EAP e um Roadmap para guiar e nivelar a visão do grupo sobre o projeto, logo em seguida veio este presente artefato e em sequência serão montados o Plano Estratégico, Plano de Qualidade e o Planejamento de Testes com seus processos de Ver. & Val. sobre o produto concreto e seus artefatos. Após a fase de definição, todas as atividades seguintes ainda serão planejadas sendo elas, medição, análise, melhora e controle.</p>
 
 ## 8. Lista das partes interessadas
 
@@ -69,15 +69,15 @@
 | Interessado  | Descrição  | Expectativa  | Responsabilidades  |
 |---|---|---|---|
 |  Equipe de Melhoria | Alunos da matéria de Melhoria de Processo de <i>Software.</i> da UnB  |  Seguir corretamente o processo DMAIC e os processos modelados durante o semestre. | Planejar, avaliar e controlar todos os processos envolvidos.  |
-| Desenvolvedores  | Desenvolvedores da <i>startup Legal Labs.</i>  |  Melhoria na produtividade e na qualidade de desesnvolvimento. |  Seguir as melhorias propostas. |
+| Desenvolvedores  | Desenvolvedores da <i>startup Legal Labs.</i>  |  Melhoria na produtividade e na qualidade de desenvolvimento. |  Seguir as melhorias propostas. |
 | Orientadora  | Professora da matéria Processo de <i>Software</i> da UnB. | Que os alunos aprendam e entendam os pontos passados na matéria.  | Orientar a equipe de melhoria  |
 
 ## 9. Requisitos para aprovação do Processo
 
-* Não atrasamento de entregas
-* Optimização no desenvolvimento
-* Assegurar a verificação e validação de todos as funcionalidades e artefatos
-* Facilitação na manutenção e evolução do produto
+* Não atrasamento de entregas;
+* Optimização no desenvolvimento;
+* Assegurar a verificação e validação de todas as funcionalidades e artefatos;
+* Facilitação na manutenção e evolução do produto.
 
 ## 10. Responsável pela autorização do Processo
 <p align="justify"> &emsp;&emsp; Desenvolvedores da empresa e orientadora da matéria.</p>
