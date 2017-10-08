@@ -14,7 +14,7 @@
 # Gerência de Riscos
 
 **Definir**
-- [Inicial](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Ger%C3%AAncia-de-Riscos)
+- [Plano de Gerência de Riscos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Ger%C3%AAncia-de-Riscos)
 
 # Soluções Técnicas
 
