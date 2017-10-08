@@ -1,1 +1,86 @@
 ### Responsáveis: Cecilia Dib e Vitor Bertulucci
+
+Sumário
+
+[1. Introdução]()
+
+ >[1.1 Finalidade](#11-finalidade)
+
+ >[1.2 Visão Geral](#14-visão-geral)
+
+[2. Escopo do Projeto]()
+
+[3. Organização do Projeto e Matriz de Responsabilidade]()
+
+[4. Cronograma de Execução e Orçamento do Projeto]()
+
+[5. Como será medido o Progresso do Projeto]()
+
+[6. Gestão de Riscos e Problemas]()
+
+[7. Gestão da Comunicação]()
+
+[8. Gestão de mudança de Escopo]()
+
+------
+
+## 1. Introdução
+
+### 1.1 Finalidade 
+
+<p align="justify"> &emsp;&emsp; Todo projeto deve ter uma organização prévia para listar atividades, tarefas, objetivos, restrições etc, ou seja, a organização completa do início ao fim, e é exatamente isso que este documento propõe, se transformando então na principal referência de organização para a equipe, nele é descrito em alto nível, em conjunto com os planos auxiliares, como será a execução, o controle, o monitoramento e o encerramentos dos processos e atividades, utilizando principalmente o conhecimento adquirido com o PMBOK.</p>
+
+### 1.2 Visão Geral
+
+<p align="justify"> &emsp;&emsp; Este documento apresenta de forma simples e direta os processos utilizados pela Legal Labs, passando o escopo, ciclo de vida, características de organização e responsabilidades, gestão de cronograma, comunicação, mudanças, progresso e riscos.</p>
+
+## 2. Escopo do Projeto
+
+<p align="justify"> &emsp;&emsp; </p>
+
+<p align="justify"> &emsp;&emsp; As definições de tarefas estão listadas na <a href="https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/EAP">Estrutura Analítica do Projeto (EAP)</a>.</p>
+
+## 3. Organização do Projeto e Matriz de Responsabilidade
+
+<p align="justify"> &emsp;&emsp; </p>
+
+## 4. Cronograma de Execução e Orçamento do Projeto
+
+<p align="justify"> &emsp;&emsp; </p>
+
+## 5. Como será medido o Progresso do Projeto
+
+<p align="justify"> &emsp;&emsp; </p>
+
+## 6. Gestão de Riscos e Problemas
+
+<p align="justify"> &emsp;&emsp; No gerenciamento de projetos em geral, está se tornando cada vez mais comum o uso de técnicas e metodologias sistêmicas para obter os melhores resultados possíveis. Todo projeto está suscetível a eventos negativos que, caso venham a acontecer, podem influenciar significamente nos resultados previstos. Deste modo, quando os gestores dão a devida atenção para a gestão dos riscos envolvidos, é possível atenuar esses possíveis problemas e impactos.</p>
+
+<p align="justify"> &emsp;&emsp; Pensando nisso, a equipe de gerência elicitou os riscos mais presentes e perigosos que poderão estar presentes no projeto. Dentre estes riscos, foram considerados desde o ... </p>
+
+<p align="justify"> &emsp;&emsp; De acordo com o PMBOK, o plano de gerenciamento de riscos considera as entradas, ferramentas e técnicas e as saídas do processo, além de obter acordo e apoio das partes interessadas, o que resulta em uma execução efetiva neste processo.</p>
+
+<p align="justify"> &emsp;&emsp; Visando evitar perdas e falhas no projeto, a equipe de gestão construirá um plano completo para gerência de riscos, baseando-se nas etapas centrais definidas no PMBOK: planejamento, identificação, análise qualitativa e quantitativa, planejamento de respostas, monitoramento e controle de riscos de um projeto. Portanto, as informações serão detalhadas neste documento chamado <a href="https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Ger%C3%AAncia-de-Riscos">Gerência de Riscos</a>.</p> 
+
+## 7. Gestão da Comunicação
+
+<p align="justify"> &emsp;&emsp; </p>
+
+## 8. Gestão de mudança de Escopo
+
+<p align="justify"> &emsp;&emsp; </p>
+
+
+<p align="justify"> &emsp;&emsp; Em caso de exigência na mudança do escopo, é necessário analisar, tomando como base as ferramentas e técnicas da gerência de riscos, todos os efeitos causados pela mesma no projeto e garantir que o requerente assine e se responsabilize por escrito por essas mudanças. Deverão ser registradas todas as mudanças, além da sua avaliação e priorização. Todas as solicitações serão armazenadas, mesmo que sejam rejeitadas.</p>
+
+Basicamente, a gestão da mudança de escopo seguirá os seguintes passos:
+
+![untitled diagram](https://cloud.githubusercontent.com/assets/15203823/25074630/4510906a-22d6-11e7-8837-d8bde4f15aef.png)
+
+
+* Registro das solicitações de mudança;
+* Análises necessárias destas solicitações;
+* Garantir o fluxo de informações relativo às mudanças;
+* Avaliar o impacto das alterações de escopo no projeto em termos de cronograma, custo, qualidade e risco;
+* Incorporar rapidamente cada mudança aprovada do escopo.
+
