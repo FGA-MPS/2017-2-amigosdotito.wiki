@@ -48,20 +48,20 @@
 
 ![riscosmps](https://user-images.githubusercontent.com/17866549/31319578-53337578-ac3c-11e7-844a-c7a0ea1c75a8.png)
 
-##### Identificar os riscos:
+#### Identificar os riscos:
 * <b>Objetivo</b>: determinar quais os riscos são mais prováveis de afetar o projeto e documentar as características de cada um [1].
 
-##### Analisar qualitativamente:
+#### Analisar qualitativamente:
 * <b>Objetivo</b>: o processo de priorização de riscos para análise ou ação posterior através da avaliação e combinação de sua probabilidade de ocorrência e impacto [1].
 
-##### Analisar quantitativamente:
+#### Analisar quantitativamente:
 * <b>Objetivo</b>: avaliar os riscos e suas interações no sentido de
 avaliar possíveis conseqüências[1].
 
-##### Planejar respostas:
+#### Planejar respostas:
 * <b>Objetivo</b>: definir as melhorias necessárias para o aproveitamento de oportunidades e respostas às ameaças[1].
 
-##### Monitorar:
+#### Monitorar:
 * <b>Objetivo</b>: responder às mudanças nos riscos no decorrer do projeto[1].
 
 # 4. Categoria de Riscos
