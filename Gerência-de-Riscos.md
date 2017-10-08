@@ -18,13 +18,11 @@
 
 [5. Análise dos Riscos](#5-análise-dos-riscos)
 
-[6. Definições de Probabilidades e Impactos de Riscos](#6-definições-de-probabilidades-e-impactos-de-riscos)
+[6. Matriz de Probabilidade e Impacto](#6-matriz-de-probabilidade-e-impacto)
 
-[7. Matriz de Probabilidade e Impacto](#7-matriz-de-probabilidade-e-impacto)
+[7. Controle e Rastreabilidade](#7-controle-e-rastreabilidade)
 
-[8. Controle e Rastreabilidade](#8-controle-e-rastreabilidade)
-
-[9. Referências](#9-referências)
+[8. Referências](#8-referências)
 
 # 1. Introdução
 
@@ -33,7 +31,7 @@
 # 2. Metodologia
 
 <p align="justify"> Os riscos foram levantados atraves de uma conversa informal com alguns dos desenvolvedores da empresa, que também são membros do grupo. Após essa conversa foram listados os princpais riscos que existem no processo da empresa hoje.</p>
-<p align="justify">As definições utilizadas são de um estudo feito por Claúdio Bezerra e Denis[5], onde é listado riscos comuns em projetos de software. Abaixo pode-se visualizar uma tabela, do periódico em questão, que possui os riscos mais casuais em projetos de TI:</p>
+<p align="justify">As definições utilizadas são de um estudo feito por Claúdio Bezerra e Denis[4], onde é listado riscos comuns em projetos de software. Abaixo pode-se visualizar uma tabela, do periódico em questão, que possui os riscos mais casuais em projetos de TI:</p>
 
 ![tab](https://cloud.githubusercontent.com/assets/18271197/25181067/a3a8f2a4-24e6-11e7-8681-d6bb53fc5dde.png)
 
@@ -64,23 +62,52 @@
 * <p align="justify"><b>Objetivo</b>: responder às mudanças nos riscos no decorrer do projeto[1].</p>
 
 # 4. Categoria de Riscos
-<p align="justify">Os riscos foram categorizados e definidos de acordo com o trabalho de Claúdio Bezerra e Denis[5]. A maioria se refere a riscos internos, sendo apenas "Mudança de escopo/objetivos" um risco externo.</p>
+
+<p align="justify">Os riscos foram categorizados e definidos de acordo com o trabalho de Claúdio Bezerra e Denis[4]. A maioria se refere a riscos internos, sendo apenas "Mudança de escopo/objetivos" um risco externo.</p>
 
 ## 4.1 Detalhamento da EAR
+
 ![earmps](https://user-images.githubusercontent.com/17866549/31320103-1480c264-ac45-11e7-9433-665af3fe84b0.png)
 
 # 5. Análise dos Riscos
 
-# 6. Definições de Probabilidades e Impactos de Riscos
+<p align="justify">A fim de encontrar maneiras de analisar os riscos encontrados serão definidos alguns atributos, sendo deles: probabilidade (com seu respectivo peso), impacto e prioridade.</p>
 
-# 7. Matriz de Probabilidade e Impacto
+<p align="justify"><b>Probabilidade</b>: Se refere as chances do risco ocorrer durante o processo. Dividido em: pouco provável, moderado, provável e muito provável.</p>
 
-# 8. Controle e Rastreabilidade
+|Probabilidade (Pb)|Peso|
+|:-:|:-:|
+|Pouco provável ( < 25%)| 0.25|
+|Moderado ( 25% - 50%)| 0.5|
+|Provável (50% - 75%)| 0.75|
+|Muito provável (> 75%)| 1|
 
-# 9. Referências
+
+<p align="justify"><b>Impacto</b>: Se refere ao impacto que o risco pode vir a causar, em relação a escopo, custo, qualidade. Dividido em: baixo, moderado e alto.</p>
+
+|Impacto (I)| Descrição | Peso |
+|:-:|:-:|:-:|
+|Baixo| Tem pouca influência no projeto|0.35|
+|Moderado| Tem significância consideravel|0.70|
+|Alto| Dificulta o desenvolvimento do projeto, podendo vir a  impossibilitar o andamento do mesmo|1|
+
+<p align="justify">Para definir como qualificar o impacto escolhemos as principais frentes, objetivos, que julgamos ter em um projeto. Seriam eles: custo, tempo, escopo e qualidade. Assim chegamos as seguintes definições:</p>
+
+|Impacto / Frente | Custo | Tempo | Escopo | Qualidade |
+|:-:|:-:|:-:|:-:|:-:|
+|Baixo| Aumento dentro do esperado|Aumento negociável|Áreas secundárias do escopo afetadas|Somente aplicações muito exigentes são afetadas|
+|Moderado|Aumento negociável|Trabalho lento|Áreas principais do escopo afetadas|Redução da qualidade requer aprovação do cliente|
+|Alto|Recursos com falhas ou defeitos|Produto final incompleto, em relação ao previsto|Redução do escopo inaceitável para o cliente|Redução da qualidade inaceitável para o cleinte|
+
+<p align="justify"><b>Prioridade</b>: Após checar a probabilidade e o impacto do risco temos que priorizar uma ação para solucionar tal situação. Dividido em: prevenir, controlar e mitigar.</p>
+
+# 6. Matriz de Probabilidade e Impacto
+
+# 7. Controle e Rastreabilidade
+
+# 8. Referências
 
 * [1] PMI (PROJECT MANAGEMENT INSTITUTE). Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK®) – Quinta Edição. Newtown Square: Project Management Institute, 2009.
-* [2] <i>What If</i>, BlogTek - Disponível em: <<http://blogtek.com.br/what-if-ferramenta-identificacao-riscos/>>.
-* [3] Riscos, <i>EasyBok</i> - Disponível em: <<http://www.easybok.com.br/downloads/categorias/11-riscos/>>.
-* [4] Ferramentas de gestão e análise de Riscos, Qualidade Simples - Disponível em: <<http://blog.qualidadesimples.com.br/2016/06/06/6-melhores-ferramentas-de-gestao-e-analise-de -risco/>>.
-* [5] Electronic Document Format(ABNT) LEOPOLDINO, Cláudio Bezerra; BORENSTEIN, Denis. Componentes de risco para a gestão de projetos de software. REAd. Rev. eletrôn. adm. (Porto Alegre),  Porto Alegre ,  v. 17, n. 3, p. 636-659,  Dec.  2011 . Available from <http://www.scielo.br/scielo.php?cript=sci_arttext&pid=S1413-23112011000300003&lng=en&nrm=iso>. http://dx.doi.org/10.1590/S1413-23112011000300003.
+* [2] Riscos, <i>EasyBok</i> - Disponível em: <<http://www.easybok.com.br/downloads/categorias/11-riscos/>>.
+* [3] Ferramentas de gestão e análise de Riscos, Qualidade Simples - Disponível em: <<http://blog.qualidadesimples.com.br/2016/06/06/6-melhores-ferramentas-de-gestao-e-analise-de -risco/>>.
+* [4] Electronic Document Format(ABNT) LEOPOLDINO, Cláudio Bezerra; BORENSTEIN, Denis. Componentes de risco para a gestão de projetos de software. REAd. Rev. eletrôn. adm. (Porto Alegre),  Porto Alegre ,  v. 17, n. 3, p. 636-659,  Dec.  2011 . Available from <http://www.scielo.br/scielo.php?cript=sci_arttext&pid=S1413-23112011000300003&lng=en&nrm=iso>. http://dx.doi.org/10.1590/S1413-23112011000300003.
