@@ -46,31 +46,28 @@
 # 3. Processo de Gerência de Riscos
 <p align="justify">O PMBOK define como é feita a gerência de riscos atraves de um processo com etapaas bem definidas. Seus subprocessos podem ser vistos no diagrama abaixo, assim como a descrição dos mesmos:<p>
 
-![riscosmps](https://user-images.githubusercontent.com/17866549/31319578-53337578-ac3c-11e7-844a-c7a0ea1c75a8.png)
+<p align="justify">![riscosmps](https://user-images.githubusercontent.com/17866549/31319578-53337578-ac3c-11e7-844a-c7a0ea1c75a8.png)</p>
 
-##### Identificar os riscos:
-* <b>Objetivo</b>: determinar quais os riscos são mais prováveis de afetar o projeto e documentar as características de cada um [1].
+#### Identificar os riscos:
+* <p align="justify"><b>Objetivo</b>: determinar quais os riscos são mais prováveis de afetar o projeto e documentar as características de cada um [1].</p>
 
-##### Analisar qualitativamente:
-* <b>Objetivo</b>: o processo de priorização de riscos para análise ou ação posterior através da avaliação e combinação de sua probabilidade de ocorrência e impacto [1].
+#### Analisar qualitativamente:
+* <p align="justify"><b>Objetivo</b>: o processo de priorização de riscos para análise ou ação posterior através da avaliação e combinação de sua probabilidade de ocorrência e impacto [1].</p>
 
-##### Analisar quantitativamente:
-* <b>Objetivo</b>: avaliar os riscos e suas interações no sentido de
-avaliar possíveis conseqüências[1].
+#### Analisar quantitativamente:
+* <p align="justify"><b>Objetivo</b>: avaliar os riscos e suas interações no sentido de avaliar possíveis conseqüências[1].</p>
 
-##### Planejar respostas:
-* <b>Objetivo</b>: definir as melhorias necessárias para o aproveitamento de oportunidades e respostas às ameaças[1].
+#### Planejar respostas:
+* <p align="justify"><b>Objetivo</b>: definir as melhorias necessárias para o aproveitamento de oportunidades e respostas às ameaças[1].</p>
 
-##### Monitorar:
-* <b>Objetivo</b>: responder às mudanças nos riscos no decorrer do projeto[1].
+#### Monitorar:
+* <p align="justify"><b>Objetivo</b>: responder às mudanças nos riscos no decorrer do projeto[1].</p>
 
 # 4. Categoria de Riscos
+<p align="justify">Os riscos foram categorizados e definidos de acordo com o trabalho de Claúdio Bezerra e Denis[5]. A maioria se refere a riscos internos, sendo apenas "Mudança de escopo/objetivos" um risco externo.</p>
 
 ## 4.1 Detalhamento da EAR
-
-### 4.1.1 Interno
-
-### 4.1.2 Externo
+![earmps](https://user-images.githubusercontent.com/17866549/31320103-1480c264-ac45-11e7-9433-665af3fe84b0.png)
 
 # 5. Análise dos Riscos
 
