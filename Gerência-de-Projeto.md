@@ -64,7 +64,14 @@ Sumário
 
 ## 7. Gestão da Comunicação
 
-<p align="justify"> &emsp;&emsp; </p>
+<p align="justify"> &emsp;&emsp; De acordo com o PMBOK, o gerenciamento das comunicações do projeto inclui os processos responsáveis por assegurar que as informações do projeto sejam planejadas, coletadas, criadas, distribuídas, armazenadas, recuperadas, gerenciadas, controladas, monitoradas e finalmente dispostas de maneira oportuna e apropriada. Os gerentes do projeto se comunicam com os membros da equipe e com as partes interessadas do projeto, tanto interna quanto externas à organização. Essa comunicação influencia diretamente na execução e no resultado do processo.</p>
+
+### 7.1 Ferramentas de Comunicação
+
+|Ferramenta|Descrição|
+|:-------:|:------:|
+| ![telegram](https://cloud.githubusercontent.com/assets/15203823/24332192/b6ac008e-1218-11e7-85db-bc56463a3e76.png) | <i>Telegram</i> - utilizado para comunicações rápidas entre a equipe.  |
+| ![github](https://cloud.githubusercontent.com/assets/15203823/24335784/2ceab506-125a-11e7-8b5b-313da8168547.png)    | <i>GitHub</i> - usado para produção dos artefatos.              |
 
 ## 8. Gestão de mudança de Escopo
 
