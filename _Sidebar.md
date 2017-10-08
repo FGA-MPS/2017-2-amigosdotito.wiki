@@ -24,7 +24,7 @@
 # Ver & Val
 
 **Definir**
-- [Roadmap](https://drive.google.com/file/d/0B3wSBC_acUqiRmN1QjRDZzBjUmc/view?usp=sharing)
+- [Roadmap](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Roadmap---Ver-&-Val)
 - [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura---Processo-de-Ver-&-Val)
 - [Planejamento Estratégico]()
 - [Plano de Qualidade]()
