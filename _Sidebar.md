@@ -10,7 +10,7 @@
 # Gerência de Projeto
 
 **Definir**
-- [Inicial](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Ger%C3%AAncia-de-Projeto)
+- [Plano de Gerência de Projeto](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Ger%C3%AAncia-de-Projeto)
 # Gerência de Riscos
 
 **Definir**
