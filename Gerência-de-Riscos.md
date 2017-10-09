@@ -77,31 +77,34 @@
 
 |Probabilidade (Pb)|Peso|
 |:-:|:-:|
-|Pouco provável ( < 25%)| 0.25|
-|Moderado ( 25% - 50%)| 0.5|
-|Provável (50% - 75%)| 0.75|
-|Muito provável (> 75%)| 1|
+|Pouco provável ( < 25%)| 0.10|
+|Moderado ( 25% - 50%)| 0.20|
+|Provável (50% - 75%)| 0.40|
+|Muito provável (> 75%)| 0.80|
 
 
 <p align="justify"><b>Impacto</b>: Se refere ao impacto que o risco pode vir a causar, em relação a escopo, custo, qualidade. Dividido em: baixo, moderado e alto.</p>
 
-|Impacto (I)| Descrição | Peso |
+|Impacto (I)|  Peso |
 |:-:|:-:|:-:|
-|Baixo| Tem pouca influência no projeto|0.35|
-|Moderado| Tem significância consideravel|0.70|
-|Alto| Dificulta o desenvolvimento do projeto, podendo vir a  impossibilitar o andamento do mesmo|1|
+|Baixo|0.10|
+|Moderado|0.20|
+|Alto|0.40|
+|Muito alto|0.80|
 
 <p align="justify">Para definir como qualificar o impacto escolhemos as principais frentes, objetivos, que julgamos ter em um projeto. Seriam eles: custo, tempo, escopo e qualidade. Assim chegamos as seguintes definições:</p>
 
 |Impacto / Frente | Custo | Tempo | Escopo | Qualidade |
 |:-:|:-:|:-:|:-:|:-:|
-|Baixo| Aumento dentro do esperado|Aumento negociável|Áreas secundárias do escopo afetadas|Somente aplicações muito exigentes são afetadas|
-|Moderado|Aumento negociável|Trabalho lento|Áreas principais do escopo afetadas|Redução da qualidade requer aprovação do cliente|
-|Alto|Recursos com falhas ou defeitos|Produto final incompleto, em relação ao previsto|Redução do escopo inaceitável para o cliente|Redução da qualidade inaceitável para o cleinte|
+|<b>Baixo</b>| <10% aumento do custo| <5% aumento do tempo| Áreas secundárias do escopo afetadas| Somente aplicações muito exigentes são afetadas|
+|<b>Moderado</b>| 10 - 20% aumento do custo| 5 - 10% aumento do tempo| Áreas principais do escopo afetadas| Redução da qualidade requer aprovação do patrocinador|
+|<b>Alto</b>| 20 - 40% aumento do custo| 10 - 20% aumento do tempo|Redução do escopo inaceitável para o patrocinador|Redução do escopo inaceitável para o patrocinador|
+|<b>Muito alto</b>| >40% aumento do custo| > 20% aumento do tempo| Produto final do projeto é efetivamente inútil|Produto final do projeto é efetivamente inútil|
 
 <p align="justify"><b>Prioridade</b>: Após checar a probabilidade e o impacto do risco temos que priorizar uma ação para solucionar tal situação. Dividido em: prevenir, controlar e mitigar.</p>
 
 # 6. Matriz de Probabilidade e Impacto
+
 
 # 7. Controle e Rastreabilidade
 
