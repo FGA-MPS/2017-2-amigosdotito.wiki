@@ -86,7 +86,7 @@
 <p align="justify"><b>Impacto</b>: Se refere ao impacto que o risco pode vir a causar, em relação a escopo, custo, qualidade. Dividido em: baixo, moderado e alto.</p>
 
 |Impacto (I)|  Peso |
-|:-:|:-:|:-:|
+|:-:|:-:|
 |Baixo|0.10|
 |Moderado|0.20|
 |Alto|0.40|
