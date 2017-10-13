@@ -7,7 +7,7 @@
 ----
 
 ## 1. Processo
-![plano de coleta](https://user-images.githubusercontent.com/18271197/31569149-130d6906-b04f-11e7-8b47-d946edb90541.png)
+![plano de coleta](https://user-images.githubusercontent.com/18271197/31569336-9c3fc63c-b050-11e7-9335-322b90707f18.png)
 
 ## 2. Descrição
 
