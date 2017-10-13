@@ -26,23 +26,23 @@
 
 # 1. Introdução
 
-<p align="justify">Esse documento tem como objetivo identificar e mapear os riscos existentes no processo atual da <i>LegalLabs</i>, para que assim possamos verificar a abordagem necessária e as atitudes a serem todas para redução desses riscos nos projetos. Pois em grande parte de projetos de Desenvolvimento de Software a gerência de riscos é necessária para garantir o sucesso do produto final, minimizando durante o processo a taxa de falhas existentes, muitas vezes gerado por uma gestão falha.</p>
+<p align="justify">&emsp;&emsp; Esse documento tem como objetivo identificar e mapear os riscos existentes no processo atual da <i>LegalLabs</i>, para que assim possamos verificar a abordagem necessária e as atitudes a serem todas para redução desses riscos nos projetos. Pois em grande parte de projetos de Desenvolvimento de Software a gerência de riscos é necessária para garantir o sucesso do produto final, minimizando durante o processo a taxa de falhas existentes, muitas vezes gerado por uma gestão falha.</p>
 
 # 2. Metodologia
 
-<p align="justify"> Os riscos foram levantados atraves de uma conversa informal com alguns dos desenvolvedores da empresa, que também são membros do grupo. Após essa conversa foram listados os princpais riscos que existem no processo da empresa hoje.</p>
-<p align="justify">As definições utilizadas são de um estudo feito por Claúdio Bezerra e Denis[4], onde é listado riscos comuns em projetos de software. Abaixo pode-se visualizar uma tabela, do periódico em questão, que possui os riscos mais casuais em projetos de TI:</p>
+<p align="justify"> &emsp;&emsp; Os riscos foram levantados atraves de uma conversa informal com alguns dos desenvolvedores da empresa, que também são membros do grupo. Após essa conversa foram listados os princpais riscos que existem no processo da empresa hoje.</p>
+<p align="justify">&emsp;&emsp; As definições utilizadas são de um estudo feito por Claúdio Bezerra e Denis[4], onde é listado riscos comuns em projetos de software. Abaixo pode-se visualizar uma tabela, do periódico em questão, que possui os riscos mais casuais em projetos de TI:</p>
 
 ![tab](https://cloud.githubusercontent.com/assets/18271197/25181067/a3a8f2a4-24e6-11e7-8681-d6bb53fc5dde.png)
 
-<p align="justify">Algumas ferramentas serão usadas para auxiliar na gerência, uma delas é o CheckList que "serve para verificar a aplicação — ou não — das medidas recomendadas em processos de análise de risco anteriores"[4]. O CheckList possui a seguinte estrutura: </p>
+<p align="justify">&emsp;&emsp; Algumas ferramentas serão usadas para auxiliar na gerência, uma delas é o CheckList que "serve para verificar a aplicação — ou não — das medidas recomendadas em processos de análise de risco anteriores"[4]. O CheckList possui a seguinte estrutura: </p>
 
 |Risco|Situação|Resposta|Resultado|
 |:-:|:-:|:-:|:-:|
 |RN1 - Identificação do risco|Status do risco|A medida as er tomada| A resposta dada surtiu efeito?|
 
 # 3. Processo de Gerência de Riscos
-<p align="justify">O PMBOK define como é feita a gerência de riscos atraves de um processo com etapaas bem definidas. Seus subprocessos podem ser vistos no diagrama abaixo, assim como a descrição dos mesmos:<p>
+<p align="justify">&emsp;&emsp; O PMBOK define como é feita a gerência de riscos atraves de um processo com etapaas bem definidas. Seus subprocessos podem ser vistos no diagrama abaixo, assim como a descrição dos mesmos:<p>
 
 <p align="justify">![riscosmps](https://user-images.githubusercontent.com/17866549/31319578-53337578-ac3c-11e7-844a-c7a0ea1c75a8.png)</p>
 
@@ -63,7 +63,7 @@
 
 # 4. Categoria de Riscos
 
-<p align="justify">Os riscos foram categorizados e definidos de acordo com o trabalho de Claúdio Bezerra e Denis[4]. A maioria se refere a riscos internos, sendo apenas "Mudança de escopo/objetivos" um risco externo.</p>
+<p align="justify">&emsp;&emsp; Os riscos foram categorizados e definidos de acordo com o trabalho de Claúdio Bezerra e Denis[4]. A maioria se refere a riscos internos, sendo apenas "Mudança de escopo/objetivos" um risco externo.</p>
 
 ## 4.1 Detalhamento da EAR
 
@@ -71,7 +71,7 @@
 
 # 5. Análise dos Riscos
 
-<p align="justify">A fim de encontrar maneiras de analisar os riscos encontrados serão definidos alguns atributos, sendo deles: probabilidade (com seu respectivo peso), impacto e prioridade.</p>
+<p align="justify">&emsp;&emsp; A fim de encontrar maneiras de analisar os riscos encontrados serão definidos alguns atributos, sendo deles: probabilidade (com seu respectivo peso), impacto e prioridade.</p>
 
 <p align="justify"><b>Probabilidade</b>: Se refere as chances do risco ocorrer durante o processo. Dividido em: pouco provável, moderado, provável e muito provável.</p>
 
@@ -92,7 +92,7 @@
 |Alto|0.40|
 |Muito alto|0.80|
 
-<p align="justify">Para definir como qualificar o impacto escolhemos as principais frentes, objetivos, que julgamos ter em um projeto. Seriam eles: custo, tempo, escopo e qualidade. Assim chegamos as seguintes definições:</p>
+<p align="justify">&emsp;&emsp; Para definir como qualificar o impacto escolhemos as principais frentes, objetivos, que julgamos ter em um projeto. Seriam eles: custo, tempo, escopo e qualidade. Assim chegamos as seguintes definições:</p>
 
 |Impacto / Frente | Custo | Tempo | Escopo | Qualidade |
 |:-:|:-:|:-:|:-:|:-:|
@@ -104,7 +104,7 @@
 <p align="justify"><b>Prioridade</b>: Após checar a probabilidade e o impacto do risco temos que priorizar uma ação para solucionar tal situação. Dividido em: prevenir, controlar e mitigar.</p>
 
 # 6. Matriz de Probabilidade e Impacto
-<p align="justify">Para alinhar os riscos e transparecer melhor sobre o impacto e a probabilidade de ocorrência dos mesmos, será mostrado à seguir a matriz de probabilidade e impacto dos riscos.</p>
+<p align="justify">&emsp;&emsp; Para alinhar os riscos e transparecer melhor sobre o impacto e a probabilidade de ocorrência dos mesmos, será mostrado à seguir a matriz de probabilidade e impacto dos riscos.</p>
 
 | Risco | Descrição | Probabilidade | Impacto |
 |:-----:|:---------:|:-------------:|:-------:|
