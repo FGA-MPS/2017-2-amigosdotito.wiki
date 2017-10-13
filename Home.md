@@ -12,9 +12,10 @@
 |Thiago Moreira|@thiagocmoreira|thiago.cmoreira@yahoo.com.br|
 |Vitor Bertulucci|@vitorbertulucci|vitorbertulucci@gmail.com|
 
-### 2. Tema
+### 2. Descrição e Divisão do processo de melhoria
+<p align="justify">&emsp;&emsp;O processo de melhoria será seguido em acordo com o <a href="https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/DMAIC">DMAIC</a>, onde as três primeiras fases serão seguidas com o auxílio do método SCAMPI C. A escolha do método C veio pelo fato da equipe ser pequena, por haver pouco recurso para a aplicação de melhorias e a necessiade menos rigorosa imposta pelo cliente.</p>
 
-### 3. Responsáveis
+## 2.1 Responsáveis
 
 - Desenvolvimento de Requisitos: Thiago / Rafael
 - Gerencia de Projeto: Vitor / Cecilia

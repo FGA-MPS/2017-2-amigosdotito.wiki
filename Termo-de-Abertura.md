@@ -32,13 +32,12 @@
 
 ## 3. Descrição dos problemas em alto nível [Deve ser completado com descrição das outras áreas]
 
-<p align="justify"> &emsp;&emsp; Segundo Pressman, engenheiros de <i>software</i> buscam qualidade aplicando métodos e medidas técnicas sólidas, coduzindo revisões técnicas formais e efetuando teste de <i>software bem planejado</i>. Então, tomando essa afirmação como base de avaliação,os seguintes problemas de alto nível foram inicialemente identificados, sendo estes futuramente atualizados como issues do repositório.</p>
+<p align="justify"> &emsp;&emsp; Segundo Pressman, engenheiros de <i>software</i> buscam qualidade aplicando métodos e medidas técnicas sólidas, coduzindo revisões técnicas formais e efetuando teste de <i>software bem planejado</i>. Então, tomando essa afirmação como base de avaliação,os seguintes problemas de alto nível foram inicialemente identificados, sendo estes futuramente atualizados e validados com os interessados como issues do repositório.</p>
 
 * Falta de processo de Verificação
 * Falta de processo de Validação
 * Falta de planejamento de Testes em geral
-
-<p align="justify"> &emsp;&emsp; Concluindo, a empresa se preocupa em realizar a Ver & Val no momento da entrega, gerando assim mais um grande possível problema: <b>O <i>software</i> não cumprir todas as especificações e necessidades do cliente</b>.</p>
+* Falta de planejamento de qualidade
 
 ## 4. Requisitos de Alto Nível [Deve ser completado com descrição das outras áreas]
 
