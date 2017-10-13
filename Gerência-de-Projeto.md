@@ -87,8 +87,7 @@
 
 ## 8. Gestão de mudança de Escopo
 
-<p align="justify"> &emsp;&emsp; </p>
-
+<p align="justify"> &emsp;&emsp; No gerenciamento de projetos, é de suma importância definir e controlar o escopo do projeto de maneira apropriada. Geralmente, as mudanças no escopo são adequadas ainda durante a fase de iniciação do ciclo de vida do projeto. Quando implementadas após o fechamento de escopo, o impacto no custo e cronograma será relativamente maior, portanto, é importante que as necessidades e requisitos sejam definidos fielmente antes da mudanças de fase.</p>
 
 <p align="justify"> &emsp;&emsp; Em caso de exigência na mudança do escopo, é necessário analisar, tomando como base as ferramentas e técnicas da gerência de riscos, todos os efeitos causados pela mesma no projeto e garantir que o requerente assine e se responsabilize por escrito por essas mudanças. Deverão ser registradas todas as mudanças, além da sua avaliação e priorização. Todas as solicitações serão armazenadas, mesmo que sejam rejeitadas.</p>
 
