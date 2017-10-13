@@ -30,6 +30,7 @@
 - [Roadmap](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Roadmap---Ver-&-Val)
 
 **Medir**
+- [Mapeamento dos problemas](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Mapeamento-dos-Problemas)
 
 **Analisar**
 
