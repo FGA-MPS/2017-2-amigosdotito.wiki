@@ -44,12 +44,10 @@
 
 |  ID | Descrição  | Prioridade  |
 |---|---|---|
-| RAN01  | Modelagem do Plano Estratégico  | Alta  |
-| RAN02  | Modelagem do Processo de Verificação  | Alta  |
-| RAN03  |  Modelagem do Processo de Validação |  Alta |
-| RAN04  |  Modelagem do Plano de Qualidade |  Média |
-| RAN05  |  Levantamento da ferramentas de testes e análises | Média  |
-| RAN06  |  Modelagem do Processo de Testes |  Alta |
+| RAN01  | Modelagem do Processo de Verificação  | Alta  |
+| RAN02  |  Modelagem do Processo de Validação |  Alta |
+| RAN03  |  Modelagem do Plano de Qualidade |  Média |
+| RAN04  |  Modelagem do Processo de Testes |  Alta |
 
 ## 5. Restrições
 <p align="justify"> &emsp;&emsp; Por enquanto não há restrições no projeto.</p>
