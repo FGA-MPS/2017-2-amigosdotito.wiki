@@ -104,7 +104,23 @@
 <p align="justify"><b>Prioridade</b>: Após checar a probabilidade e o impacto do risco temos que priorizar uma ação para solucionar tal situação. Dividido em: prevenir, controlar e mitigar.</p>
 
 # 6. Matriz de Probabilidade e Impacto
+<p align="justify">Para alinhar os riscos e transparecer melhor sobre o impacto e a probabilidade de ocorrência dos mesmos, será mostrado à seguir a matriz de probabilidade e impacto dos riscos.</p>
 
+| Risco | Descrição | Probabilidade | Impacto |
+|:-----:|:---------:|:-------------:|:-------:|
+| RN01 | Falta de metodologia/processo de desenvolvimento | Alta |Alto |
+| RN02 | Controle pobre ou inexistente | Alta | Médio |
+| RN03 | Falta de metodologia efetiva de gerenciamento de projetos | Alta | Muito alto |
+| RN04 | Prazos e tempo de tarefas mal estimados | Muito alta | Muito alto |
+| RN05 | Planejamento inexistente ou inadequado | Muito alta | Muito alto |
+| RN06 | Definição imprópria de papéis e responsabilidades | Muito baixa | Muito baixo |
+| RN07 | Falta de habilidades/experiência para o gerenciamento do projeto | Média | Alto |
+| RN08 | Custos mal estimados | Alta | Alto |
+| RN09 | Falta de motivação da equipe | Média | Muito alto |
+| RN10 | Ferramentas impróprias para o desenvolvimento | Média | Alto |
+| RN11 | Volatilidade da equipe de desenvolvimento | Alta | Alto |
+| RN12 | Pessoal involvido insuficiente/inapropriado | Muito baixa | Muito baixo |
+| RN13 | Falta de habilidade interpessoais na liderança do projeto | Média | Muito alto |
 
 # 7. Controle e Rastreabilidade
 
