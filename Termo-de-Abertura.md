@@ -53,6 +53,10 @@
 | RAN02  |  Modelagem do Processo de Validação |  Alta |
 | RAN03  |  Modelagem do Plano de Qualidade |  Média |
 | RAN04  |  Modelagem do Processo de Testes |  Alta |
+| RAN05  | Modelagem do Plano Estratégico  | Alta  |
+| RAN06  | Modelagem do processo de Solução técnica  | Alta  |
+| RAN07  |  Levantamento das ferramentas de Design |  Alta |
+
 
 ## 5. Restrições
 <p align="justify"> &emsp;&emsp; Por enquanto não há restrições no projeto.</p>
