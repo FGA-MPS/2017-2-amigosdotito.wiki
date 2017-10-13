@@ -3,6 +3,7 @@
 - [Cronograma](https://docs.google.com/spreadsheets/d/1sQm_h76XONkKAMEPlonAADbMs8c99mvz4hRoR3HjBB4/edit?usp=sharing)
 - [EAP](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/EAP)
 - [DMAIC](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/DMAIC)
+- [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura)
 # Desenvolvimento de Requisitos
 
 **Definir**
@@ -25,7 +26,6 @@
 
 **Definir**
 - [Roadmap](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Roadmap---Ver-&-Val)
-- [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura---Processo-de-Ver-&-Val)
 - [Planejamento Estratégico]()
 - [Plano de Qualidade]()
 - [Descrição dos Casos de Testes]()
