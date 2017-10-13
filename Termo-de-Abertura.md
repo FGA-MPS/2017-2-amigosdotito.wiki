@@ -24,13 +24,13 @@
 
 ## 1. Propósito ou Justificativa do Planejamento
 
-<p align="justify"> &emsp;&emsp; Após realizada avaliação junto à integrantes da equipe de desenvolvimento da <i>startup Legal Labs</i>, foi possível verificar, por meio de entrevista informal, potenciais falhas de alto nível, sendo estas expostas no presente documento, em relação ao processo de Verificação e Validação de <i>Software</i> da empresa.</p>
+<p align="justify"> &emsp;&emsp; Após realizada avaliação junto à integrantes da equipe de desenvolvimento da <i>startup Legal Labs</i>, foi possível verificar, por meio de entrevista informal, potenciais falhas de alto nível, sendo estas expostas no presente documento.</p>
 
 ## 2. Objetivos do Projeto
 	
-<p align="justify"> &emsp;&emsp; Tomando como base o levantamento de problemas iniciais e as necessidades de melhoria, o principal objetivo do projeto é a avaliação do presente processo de Verificação e Validação de <i>Software</i> por parte da equipe de melhoria, que procurará avaliar o processo e planejamento atual da empresa e por meio dessa avaliação poder coletar informações que fornecem evidências claras de que há problemas que podem afetar significativamente o desenvolvimento, evolução e manuntenção dos produtos atuais e futuros da <i>startup</i>. Após avaliação do que possívelmente está erroneamente aplicado à empresa, a equipe de avaliação deve propor melhorias fudamentadas em dados concretos e um acompanhamento contínuo com um próprio processo, para então futuramente reavaliar se as novas mudanças da empresa foram o bastante para mitigar seus problemas.</p>
+<p align="justify"> &emsp;&emsp; Tomando como base o levantamento de problemas iniciais e as necessidades de melhoria, o principal objetivo do projeto é a avaliação dos presentes processos de Verificação e Validação de <i>Software</i>, [... elicitar as áreas aqui...] por parte da equipe de melhoria, que procurará avaliar o planejamento atual da empresa e por meio dessa avaliação poder coletar informações que fornecem evidências claras de que há problemas que podem afetar significativamente o desenvolvimento, evolução e manuntenção dos produtos atuais e futuros da <i>startup</i>. Após avaliação do que possívelmente está erroneamente aplicado à empresa, devem ser feitas propostas de melhorias fudamentadas em dados concretos e deve ser realizado um acompanhamento contínuo para então, futuramente reavaliar se as novas mudanças da empresa foram o bastante para mitigar seus problemas.</p>
 
-## 3. Descrição dos problemas em alto nível
+## 3. Descrição dos problemas em alto nível [Deve ser completado com descrição das outras áreas]
 
 <p align="justify"> &emsp;&emsp; Segundo Pressman, engenheiros de <i>software</i> buscam qualidade aplicando métodos e medidas técnicas sólidas, coduzindo revisões técnicas formais e efetuando teste de <i>software bem planejado</i>. Então, tomando essa afirmação como base de avaliação,os seguintes problemas de alto nível foram inicialemente identificados, sendo estes futuramente atualizados por meio de um <i>checklist</i> e um quadro de situação de problemas.</p>
 
@@ -38,9 +38,9 @@
 * Falta de processo de Validação
 * Falta de planejamento de Testes em geral
 
-<p align="justify"> &emsp;&emsp; Concluindo, a empresa se preocupa apenas em entregar o produto final realizando o Ver & Val no momento da entrega, gerando assim mais um grande possível problema: <b>O <i>software</i> não cumprir todas as especificações e necessidades do cliente</b>.</p>
+<p align="justify"> &emsp;&emsp; Concluindo, a empresa se preocupa em realizar a Ver & Val no momento da entrega, gerando assim mais um grande possível problema: <b>O <i>software</i> não cumprir todas as especificações e necessidades do cliente</b>.</p>
 
-## 4. Requisitos de Alto Nível
+## 4. Requisitos de Alto Nível [Deve ser completado com descrição das outras áreas]
 
 |  ID | Descrição  | Prioridade  |
 |---|---|---|
@@ -60,7 +60,7 @@
 
 ## 7. Resumo do cronograma
 
-<p align="justify"> &emsp;&emsp; O cronograma seguirá dentro do padrão de trabalho do DMAIC, inicialmente foi construído uma EAP e um Roadmap para guiar e nivelar a visão do grupo sobre o projeto, logo em seguida veio este presente artefato e em sequência serão montados o Plano Estratégico, Plano de Qualidade e o Planejamento de Testes com seus processos de Ver. & Val. sobre o produto concreto e seus artefatos. Após a fase de definição, todas as atividades seguintes ainda serão planejadas sendo elas, medição, análise, melhora e controle.</p>
+<p align="justify"> &emsp;&emsp; O cronograma seguirá dentro do padrão de trabalho do DMAIC, inicialmente foi construído uma EAP e Roadmaps para cada área para guiar e nivelar a visão do grupo sobre o projeto, logo em seguida veio este presente artefato e em sequência serão montados os Planos Estratégicos e artefatos validados para cada área. Após a fase de definição, todas as atividades seguintes ainda serão planejadas sendo elas, medição, análise, melhora e controle.</p>
 
 ## 8. Lista das partes interessadas
 
