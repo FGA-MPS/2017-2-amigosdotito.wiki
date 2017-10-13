@@ -1,26 +1,24 @@
-### Responsáveis: Cecilia Dib e Vitor Bertulucci
+# Índice
 
-Sumário
-
-[1. Introdução]()
+[1. Introdução](#1-introdução)
 
  >[1.1 Finalidade](#11-finalidade)
 
- >[1.2 Visão Geral](#14-visão-geral)
+ >[1.2 Visão Geral](#12-visão-geral)
 
-[2. Escopo do Projeto]()
+[2. Escopo do Projeto](#2-escopo-do-projeto)
 
-[3. Organização do Projeto e Matriz de Responsabilidade]()
+[3. Organização do Projeto](#3-organização-do-projeto)
 
-[4. Cronograma de Execução e Orçamento do Projeto]()
+[4. Cronograma de Execução e Orçamento do Projeto](#4-cronograma-de-execução-e-orçamento-do-projeto)
 
-[5. Como será medido o Progresso do Projeto]()
+[5. Como será medido o Progresso do Projeto](#5-como-será-medido-o-progresso-do-projeto)
 
-[6. Gestão de Riscos e Problemas]()
+[6. Gestão de Riscos e Problemas](#6-gestão-de-riscos-e-problemas)
 
-[7. Gestão da Comunicação]()
+[7. Gestão da Comunicação](#7-gestão-da-comunicação)
 
-[8. Gestão de mudança de Escopo]()
+[8. Gestão de mudança de Escopo](#8-gestão-de-mudança-de-escopo)
 
 ------
 
@@ -70,7 +68,7 @@ Sumário
 
 <p align="justify"> &emsp;&emsp; No gerenciamento de projetos em geral, está se tornando cada vez mais comum o uso de técnicas e metodologias sistêmicas para obter os melhores resultados possíveis. Todo projeto está suscetível a eventos negativos que, caso venham a acontecer, podem influenciar significamente nos resultados previstos. Deste modo, quando os gestores dão a devida atenção para a gestão dos riscos envolvidos, é possível atenuar esses possíveis problemas e impactos.</p>
 
-<p align="justify"> &emsp;&emsp; Pensando nisso, a equipe de gerência elicitou os riscos mais presentes e perigosos que poderão estar presentes no projeto. Dentre estes riscos, foram considerados desde o ... <b>***</b> </p>
+<p align="justify"> &emsp;&emsp; Pensando nisso, a equipe de gerência elicitou os riscos mais presentes e perigosos que poderão estar presentes no projeto. Dentre estes riscos, foram considerados desde a falta de metofologia/processo de desenvolvimento até falta de habilidades interpessoais na liderança do projeto.</p>
 
 <p align="justify"> &emsp;&emsp; De acordo com o PMBOK, o plano de gerenciamento de riscos considera as entradas, ferramentas e técnicas e as saídas do processo, além de obter acordo e apoio das partes interessadas, o que resulta em uma execução efetiva neste processo.</p>
 
