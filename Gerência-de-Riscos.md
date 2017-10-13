@@ -35,6 +35,7 @@
 
 ![tab](https://cloud.githubusercontent.com/assets/18271197/25181067/a3a8f2a4-24e6-11e7-8681-d6bb53fc5dde.png)
 
+<p align="justify">&emsp;&emsp; Vale ressaltar que os valores do quadro acima não serão utilizados, apenas os conceitos para guiar a equipe no momento de categorizar os riscos.</p>
 <p align="justify">&emsp;&emsp; Algumas ferramentas serão usadas para auxiliar na gerência, uma delas é o CheckList que "serve para verificar a aplicação — ou não — das medidas recomendadas em processos de análise de risco anteriores"[4]. O CheckList possui a seguinte estrutura: </p>
 
 |Risco|Situação|Resposta|Resultado|
