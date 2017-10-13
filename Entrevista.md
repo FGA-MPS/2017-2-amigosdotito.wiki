@@ -7,7 +7,7 @@
 ----
 
 ## 1. Restrições da Entrevista
-<p align="justify">&emsp;&emsp; Não deve-se expor nomes de entrevistados em nenhum documento, não deve ser exposto estratégias de negócio da empresa ou novas ideias e as perguntas devem ser feitas de forma genérica. </p>
+<p align="justify">&emsp;&emsp; Não deve-se expor nomes de entrevistados em nenhum documento, não deve ser exposto estratégias de negócio da empresa ou novas ideias e as perguntas devem ser feitas de forma genérica. Segundo o método SCAMPI, deveriam ser realizadas entrevistas, uma com o gerente de projeto, e uma com o grupo de desenvolvimento, mas o projeto não possue um gerente.</p>
 
 ## 2. Perguntas e Respostas
 
@@ -73,3 +73,28 @@
 
 * <b>Com base em que chegaram a essa conclusão (resposta acima) ?</b> <br>
 <b>R:</b> Porque no começo a gente tentava seguir muito o processo e a metodologia de scrum, mas com o passar  do tempo e os prazos apertando a gente foi vendo que tava gerando muito overhead, então, decidimos ir abandonando aos poucos e fomos criando a tal "sinergia" de trabalho, onde a gente interage bem, cada um sabe o que está acontecendo e o que tem que fazer pra chegar no final. Ás vezes é meio obscuro, principalmente quando tá começando um projeto, mas conforme vai avançando vai ficando melhor.
+
+----
+
+* <b>Existe um cronograma ?</b> <br>
+<b>R:</b> Só o cronograma da semana que vem e a data final de entrega.
+
+----
+
+* <b>Como foi definida as atribuições de atividades para cada membro do time ?</b> <br>
+<b>R:</b> Baseado na aptidão e na vontade de cada um.
+
+----
+
+* <b>Quem é responsável por verificar as entregas ? E acomponhar a equipe.</b> <br>
+<b>R:</b> A própria equipe de desenvolvimento. Usamos o crivo do gitlab, onde duas pessoas tem que aceiar o incremento de codigo.
+
+----
+
+* <b>Como é feita a gerência de riscos ?</b> <br>
+<b>R:</b>  Não existe gerência de risco.
+
+----
+
+* <b>Como é feita a gerência da Verificação e Validação ?</b> <br>
+<b>R:</b> Verificação e Validação só na hora da entrega do pull request, onde rodamos aos poucos os testes que temos e duas pessoas auditam o código.
