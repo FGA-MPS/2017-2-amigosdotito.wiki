@@ -34,10 +34,10 @@
 
 <p align="justify"> &emsp;&emsp; Segundo Pressman, engenheiros de <i>software</i> buscam qualidade aplicando métodos e medidas técnicas sólidas, coduzindo revisões técnicas formais e efetuando teste de <i>software bem planejado</i>. Então, tomando essa afirmação como base de avaliação,os seguintes problemas de alto nível foram inicialemente identificados, sendo estes futuramente atualizados e validados com os interessados como issues do repositório.</p>
 
-* Falta de processo de Verificação
-* Falta de processo de Validação
+* Falta de rigorosidade na Validação
+* Falta de rigorosidade na Verificação
 * Falta de planejamento de Testes em geral
-* Falta de planejamento de qualidade
+* Falta de planejamento de Qualidade
 
 ## 4. Requisitos de Alto Nível [Deve ser completado com descrição das outras áreas]
 
