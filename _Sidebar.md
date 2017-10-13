@@ -3,7 +3,6 @@
 **Definir**
 
 - [Cronograma](https://docs.google.com/spreadsheets/d/1sQm_h76XONkKAMEPlonAADbMs8c99mvz4hRoR3HjBB4/edit?usp=sharing)
-- [EAP](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/EAP)
 - [DMAIC](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/DMAIC)
 - [Entrevista](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Entrevista)
 - [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura)
@@ -27,7 +26,6 @@
 - [Mapeamento dos problemas](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Mapeamento-dos-Problemas)
 - [Plano de Coleta](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Plano-de-Coleta)
 - [Registro das coletas]()
-
 **Analisar**
 
 **Melhorar**
