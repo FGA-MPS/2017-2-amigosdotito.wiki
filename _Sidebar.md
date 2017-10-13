@@ -4,6 +4,8 @@
 - [EAP](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/EAP)
 - [DMAIC](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/DMAIC)
 - [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura)
+- [Entrevista](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Entrevista)
+
 # Desenvolvimento de Requisitos
 
 **Definir**
