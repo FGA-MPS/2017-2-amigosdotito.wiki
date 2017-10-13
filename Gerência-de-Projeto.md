@@ -28,11 +28,11 @@ Sumário
 
 ### 1.1 Finalidade 
 
-<p align="justify"> &emsp;&emsp; Todo projeto deve ter uma organização prévia para listar atividades, tarefas, objetivos, restrições etc, ou seja, a organização completa do início ao fim, e é exatamente isso que este documento propõe, se transformando então na principal referência de organização para a equipe, nele é descrito em alto nível, em conjunto com os planos auxiliares, como será a execução, o controle, o monitoramento e o encerramentos dos processos e atividades, utilizando principalmente o conhecimento adquirido com o PMBOK.</p>
+<p align="justify"> &emsp;&emsp; Todo projeto deve ter uma organização prévia para listar atividades, tarefas, objetivos, restrições etc, ou seja, a organização completa do início ao fim, e é exatamente isso que este documento propõe, se transformando então referência de organização para a equipe, nele é descrito em alto nível, em conjunto com os planos auxiliares, como será a execução, o controle, o monitoramento e o encerramentos dos processos e atividades.</p>
 
 ### 1.2 Visão Geral
 
-<p align="justify"> &emsp;&emsp; Este documento apresenta de forma simples e direta os processos utilizados pela Legal Labs, passando o escopo, ciclo de vida, características de organização e responsabilidades, gestão de cronograma, comunicação, mudanças, progresso e riscos.</p>
+<p align="justify"> &emsp;&emsp; Este documento apresenta de forma simples e direta os processos utilizados pela Legal Labs, passando o escopo, características de organização e responsabilidades, gestão de cronograma, comunicação, mudanças, progresso e riscos.</p>
 
 ## 2. Escopo do Projeto
 
@@ -40,11 +40,25 @@ Sumário
 
 <p align="justify"> &emsp;&emsp; As definições de tarefas estão listadas na <a href="https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/EAP">Estrutura Analítica do Projeto (EAP)</a>.</p>
 
-## 3. Organização do Projeto e Matriz de Responsabilidade
+## 3. Organização do Projeto
 
-<p align="justify"> &emsp;&emsp; </p>
+<p align="justify"> &emsp;&emsp; A equipe optou por definir 1 líder e 3 duplas de trabalho que ficariam responsáveis pela execução do projeto em questão. Ficou definido como:</p>
+
+> Líder: Maria Carolina
+
+> Desenvolvimento de Requisitos: Thiago / Rafael
+
+> Gerencia de Projeto: Vitor / Cecilia
+
+> Gerência de Riscos: Vitor / Cecilia
+
+> Soluções Técnicas: Thiago / Rafael
+
+> Verificação e Validação: Elmar e Danilo
 
 ## 4. Cronograma de Execução e Orçamento do Projeto
+
+<p align="justify"> &emsp;&emsp; Na necessidade de haver um documento que controle as atividades de forma cronológica para que as entregas sejam feitas sem atraso, tomou-se como atividade a elaboração de um [Cronograma](https://docs.google.com/spreadsheets/d/1sQm_h76XONkKAMEPlonAADbMs8c99mvz4hRoR3HjBB4/edit?usp=sharing), onde o mesmo foi avaliado e acompanhado pelos membros da equipe. </p>
 
 <p align="justify"> &emsp;&emsp; </p>
 
@@ -56,7 +70,7 @@ Sumário
 
 <p align="justify"> &emsp;&emsp; No gerenciamento de projetos em geral, está se tornando cada vez mais comum o uso de técnicas e metodologias sistêmicas para obter os melhores resultados possíveis. Todo projeto está suscetível a eventos negativos que, caso venham a acontecer, podem influenciar significamente nos resultados previstos. Deste modo, quando os gestores dão a devida atenção para a gestão dos riscos envolvidos, é possível atenuar esses possíveis problemas e impactos.</p>
 
-<p align="justify"> &emsp;&emsp; Pensando nisso, a equipe de gerência elicitou os riscos mais presentes e perigosos que poderão estar presentes no projeto. Dentre estes riscos, foram considerados desde o ... </p>
+<p align="justify"> &emsp;&emsp; Pensando nisso, a equipe de gerência elicitou os riscos mais presentes e perigosos que poderão estar presentes no projeto. Dentre estes riscos, foram considerados desde o ... <b>***</b> </p>
 
 <p align="justify"> &emsp;&emsp; De acordo com o PMBOK, o plano de gerenciamento de riscos considera as entradas, ferramentas e técnicas e as saídas do processo, além de obter acordo e apoio das partes interessadas, o que resulta em uma execução efetiva neste processo.</p>
 
