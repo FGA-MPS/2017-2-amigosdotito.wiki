@@ -23,7 +23,7 @@
 # Soluções Técnicas
 
 **Medir**
-- [Mapeamento dos problemas](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Mapeamento-dos-Problemas)
+- [Mapeamento dos problemas](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Mapeamento-dos-Problemas-Solu%C3%A7%C3%A3o-t%C3%A9cnica)
 - [Plano de Coleta](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Plano-de-Coleta)
 - [Registro das coletas]()
 **Analisar**
