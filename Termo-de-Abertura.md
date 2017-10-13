@@ -39,6 +39,12 @@
 * Falta de planejamento de Testes em geral
 * Falta de planejamento de Qualidade
 
+<p align="justify"> &emsp;&emsp; De acordo com o modelo de maturidade CMMI, o propósito da solução técnica é projetar, desenvolver e implementar soluções para os requisitos, e isso engloba avaliar e selecionar requisitos, desenvolver design detalhado da solução e implementar o design do produto ou componente. Dito isso, pôde-se verificar alguns problemas referentes na <i>startup</i>, como os listados abaixo:
+
+* Falta de análise dos requisitos
+* Falta de desenvolvimento do design
+* Falta de um processo para o desenvolvimento
+
 ## 4. Requisitos de Alto Nível [Deve ser completado com descrição das outras áreas]
 
 |  ID | Descrição  | Prioridade  |
