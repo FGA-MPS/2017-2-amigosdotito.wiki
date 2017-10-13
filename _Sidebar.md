@@ -29,7 +29,4 @@
 
 **Definir**
 - [Roadmap](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Roadmap---Ver-&-Val)
-- [Planejamento Estratégico]()
-- [Plano de Qualidade]()
-- [Descrição dos Casos de Testes]()
 
