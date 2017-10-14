@@ -53,13 +53,17 @@
 
 |  ID | Descrição  | Prioridade  |
 |---|---|---|
-| RAN01  | Modelagem do Processo de Verificação  | Alta  |
+| RAN01  |  Modelagem do Processo de Verificação  | Alta  |
 | RAN02  |  Modelagem do Processo de Validação |  Alta |
 | RAN03  |  Modelagem do Plano de Qualidade |  Média |
 | RAN04  |  Modelagem do Processo de Testes |  Alta |
-| RAN05  | Modelagem do Plano Estratégico  | Alta  |
-| RAN06  | Modelagem do processo de Solução técnica  | Alta  |
+| RAN05  |  Modelagem do Plano Estratégico  | Alta  |
+| RAN06  |  Modelagem do processo de Solução técnica  | Alta  |
 | RAN07  |  Levantamento das ferramentas de Design |  Alta |
+| RAN08  |  Levantamento dos Riscos | Alta |
+| RAN09  |  Análise dos Riscos | Alta |
+| RAN10  |  Modelagem da Probabilidade e Impacto dos Riscos | Alta |
+| RAN10  |  Controle e Rastreabilidade dos Riscos | Alta |
 
 
 ## 5. Restrições
