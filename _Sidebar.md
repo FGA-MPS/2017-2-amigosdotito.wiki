@@ -9,7 +9,14 @@
 
 # Desenvolvimento de Requisitos
 
-- [Inicial](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Desenvolvimento-de-Requisitos)
+**Medir**
+- [Mapeamento dos problemas](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Mapeamento-dos-problemas-Requisitos)
+
+**Analisar**
+
+**Melhorar**
+
+**Controlar**
 
 # Gerência de Projeto
 
