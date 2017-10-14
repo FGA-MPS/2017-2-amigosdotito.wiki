@@ -63,7 +63,7 @@
 | RAN08  |  Levantamento dos Riscos | Alta |
 | RAN09  |  Análise dos Riscos | Alta |
 | RAN10  |  Modelagem da Probabilidade e Impacto dos Riscos | Alta |
-| RAN10  |  Controle e Rastreabilidade dos Riscos | Alta |
+| RAN11  |  Controle e Rastreabilidade dos Riscos | Alta |
 
 
 ## 5. Restrições
