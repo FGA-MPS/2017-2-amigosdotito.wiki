@@ -1,5 +1,3 @@
-### Responsáveis: Cecilia Dib  e Vitor Bertulucci
-
 # Índice
 
 [1. Introdução](#1-introdução)
@@ -35,7 +33,6 @@
 
 ![tab](https://cloud.githubusercontent.com/assets/18271197/25181067/a3a8f2a4-24e6-11e7-8681-d6bb53fc5dde.png)
 
-<p align="justify">&emsp;&emsp; Vale ressaltar que os valores do quadro acima não serão utilizados, apenas os conceitos para guiar a equipe no momento de categorizar os riscos.</p>
 <p align="justify">&emsp;&emsp; Algumas ferramentas serão usadas para auxiliar na gerência, uma delas é o CheckList que "serve para verificar a aplicação — ou não — das medidas recomendadas em processos de análise de risco anteriores"[4]. O CheckList possui a seguinte estrutura: </p>
 
 |Risco|Situação|Resposta|Resultado|
@@ -120,10 +117,27 @@
 | RN09 | Falta de motivação da equipe | Média | Muito alto |
 | RN10 | Ferramentas impróprias para o desenvolvimento | Média | Alto |
 | RN11 | Volatilidade da equipe de desenvolvimento | Alta | Alto |
-| RN12 | Pessoal involvido insuficiente/inapropriado | Muito baixa | Muito baixo |
-| RN13 | Falta de habilidade interpessoais na liderança do projeto | Média | Muito alto |
+| RN12 | Pessoal envolvido insuficiente/inapropriado | Muito baixa | Muito baixo |
+| RN13 | Falta de habilidades interpessoais na liderança do projeto | Média | Muito alto |
 
 # 7. Controle e Rastreabilidade
+
+| Risco | Controle |
+|:-----:|:-------:| 
+| RN01 | Desenvolver uma metodologia para criação de produto que seja capaz de abranger mecanismos de controle e requisitos, para garantir que a equipe siga a metodologia |
+| RN02 | Acompanhar o projeto em todas as fases e etapas |
+| RN03 | Definição de uma ou mais metodologias |
+| RN04 | Garantir um planejamento coerente do tempo |
+| RN05 | Garantir um planejamento adequado às necessidades dos projetos |
+| RN06 | Atribuição correta de papeis e responsabilidades bem definidas para todos os membros da equipe |
+| RN07 | Treinamentos ou contratação de pessoal especializado na área |
+| RN08 | Garantiar um planejamento coerente dos custos |
+| RN09 | Criar processos concisos que colabore na organização de toda equipe e maior adesão às metodologias definidas |
+| RN10 | Adequar ou utilizar novas ferramentas coerentes às necessidades do projeto/produto |
+| RN11 | Manter a equipe sempre motivada |
+| RN12 | Contratar pessoal qualificado ou treinar a equipe já envolvida |
+| RN13 | Contratar pessoal qualificado ou treinar a equipe já envolvida |
+
 
 # 8. Referências
 
