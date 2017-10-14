@@ -29,10 +29,10 @@
 <p align="justify"> &emsp;&emsp; Após realizada avaliação junto à integrantes da equipe de desenvolvimento da <i>startup Legal Labs</i>, foi possível verificar, por meio de entrevista informal, potenciais falhas de alto nível, sendo estas expostas no presente documento.</p>
 
 ## 2. Objetivos do Projeto
-	
-<p align="justify"> &emsp;&emsp; Tomando como base o levantamento de problemas iniciais e as necessidades de melhoria, o principal objetivo do projeto é a avaliação dos presentes processos de Verificação e Validação de <i>Software</i>, Gerência de Riscos, [... elicitar as áreas aqui...] por parte da equipe de melhoria, que procurará avaliar o planejamento atual da empresa e por meio dessa avaliação poder coletar informações que fornecem evidências claras de que há problemas que podem afetar significativamente o desenvolvimento, evolução e manuntenção dos produtos atuais e futuros da <i>startup</i>. Após avaliação do que possívelmente está erroneamente aplicado à empresa, devem ser feitas propostas de melhorias fudamentadas em dados concretos e deve ser realizado um acompanhamento contínuo para então, futuramente reavaliar se as novas mudanças da empresa foram o bastante para mitigar seus problemas.</p>
 
-## 3. Descrição dos problemas em alto nível [Deve ser completado com descrição das outras áreas]
+<p align="justify"> &emsp;&emsp; Tomando como base o levantamento de problemas iniciais e as necessidades de melhoria, o principal objetivo do projeto é a avaliação dos presentes processos de Verificação e Validação de <i>Software</i>, Gerência de Riscos, Gerência de Requisitos, Gerência de Projeto e Soluções Técnicas por parte da equipe de melhoria, que procurará avaliar o planejamento atual da empresa e por meio dessa avaliação poder coletar informações que fornecem evidências claras de que há problemas que podem afetar significativamente o desenvolvimento, evolução e manuntenção dos produtos atuais e futuros da <i>startup</i>. Após avaliação do que possívelmente está erroneamente aplicado à empresa, devem ser feitas propostas de melhorias fudamentadas em dados concretos e deve ser realizado um acompanhamento contínuo para então, futuramente reavaliar se as novas mudanças da empresa foram o bastante para mitigar seus problemas.</p>
+
+## 3. Descrição dos problemas em alto nível
 
 <p align="justify"> &emsp;&emsp; Segundo Pressman, engenheiros de <i>software</i> buscam qualidade aplicando métodos e medidas técnicas sólidas, coduzindo revisões técnicas formais e efetuando teste de <i>software bem planejado</i>. Então, tomando essa afirmação como base de avaliação,os seguintes problemas de alto nível foram inicialemente identificados, sendo estes futuramente atualizados e validados com os interessados como issues do repositório.</p>
 
@@ -49,7 +49,7 @@
 * Falta de desenvolvimento do <i>design</i>
 * Falta de um processo para o desenvolvimento
 
-## 4. Requisitos de Alto Nível [Deve ser completado com descrição das outras áreas]
+## 4. Requisitos de Alto Nível
 
 |  ID | Descrição  | Prioridade  |
 |---|---|---|
