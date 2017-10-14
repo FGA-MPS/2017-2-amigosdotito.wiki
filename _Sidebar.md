@@ -9,6 +9,8 @@
 
 # Desenvolvimento de Requisitos
 
+- [Gerência Interna de Requisitos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Gerencia-requisitos)
+
 **Medir**
 - [Mapeamento dos problemas](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Mapeamento-dos-problemas-Requisitos)
 
