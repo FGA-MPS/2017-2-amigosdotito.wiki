@@ -118,7 +118,25 @@
 | RN10 | Ferramentas impróprias para o desenvolvimento | Média | Alto |
 | RN11 | Volatilidade da equipe de desenvolvimento | Alta | Alto |
 | RN12 | Pessoal envolvido insuficiente/inapropriado | Muito baixa | Muito baixo |
-| RN13 | Falta de habilidades interpessoais na liderança do projeto | Média | Muito alto |
+| RN13 | Falta de habilidade interpessoais na liderança do projeto | Média | Muito alto |
+| RN14 | Mudança do escopo/objetivos | Muito alta | Muito alto |
+| RN15 | Volatilidade dos requisitos | Muito alta | Muito alto |
+| RN16 | Requisitos mal entendidos e/ou mal definidos | Muito alta | Muito alto |
+| RN17 | Escopo/objetivos pouco claro ou equivocados | Muito alta | Muito alto |
+| RN18 | Introdução de nova tecnologia | Alta | Muito baixo |
+| RN19 | Falta de conhecimento/habilidades necessárias para o projeto | Alto | Baixo |
+| RN20 | Projetos de multiplos fornecedores | Muito alta | Alto |
+| RN21 | Assunto novo ou não familiar | Médio | Médio |
+| RN22 | Falta de comprometimento da alta gerência | Alto | Alto |
+| RN23 | Falta de obter comprometimento do cliente | Baixo | Alto |
+| RN24 | Gerenciamento impróprio de mudanças | Baixo | Alto |
+| RN25 | Falta de poderes para o gerenciamento de projeto | Baixo | Médio |
+| RN26 | Conflitos entre departamentos do usuário | Baixo | Baixo |
+| RN27 | Falta de cooperação dos usuários | Muito Baixo | Alto |
+| RN28 | Falta de envolvimento adequado do usuário | Baixo | Alto |
+| RN29 | Grande número de unidades organizacionais do cliente | Médio | Alto |
+| RN30 | Falha em gerenciar as expectavivas do usuários finais | Médio | Alto |
+| RN31 | Mudança na propriedade ou no gerente sênior do projeto | Baixo | Baixo |
 
 # 7. Controle e Rastreabilidade
 
