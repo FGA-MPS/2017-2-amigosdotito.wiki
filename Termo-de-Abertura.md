@@ -12,15 +12,17 @@
 
 [6. Limites do Processo](#6-limites-do-projeto)
 
-[7. Riscos do Projeto](#7-riscos-do-projeto)
+[7. Gerência de Requisitos](#7-gerência-de-requisitos)
 
-[8. Resumo do cronograma](#8-resumo-do-cronograma)
+[8. Riscos do Projeto](8-riscos-do-projeto)
 
-[9. Lista das partes interessadas](#9-lista-das-partes-interessadas)
+[9. Resumo do cronograma](#9-resumo-do-cronograma)
 
-[10. Requisitos para aprovação do Processo](#10-requisitos-para-aprovação-do-processo)
+[10. Lista das partes interessadas](#10-lista-das-partes-interessadas)
 
-[11. Responsável pela autorização do Processo](#11-responsável-pela-autorização-do-processo)
+[11. Requisitos para aprovação do Processo](#11-requisitos-para-aprovação-do-processo)
+
+[12. Responsável pela autorização do Processo](#12-responsável-pela-autorização-do-processo)
 
 ----
 
@@ -73,16 +75,20 @@
 
 <p align="justify"> &emsp;&emsp; A presente proposta de melhoria será aplicada apenas até o fim da matéria de Melhoria de Processo de <i>Software</i> e sendo uma empresa com um alto nível de mutabilidade em sua estrutura e processo de trabalho, possivelmente será difícil seguir perfeitamente a aplicação das melhorias.</p>
 
-## 7. Riscos do Projeto
+## 7. Gerência de Requisitos
+
+<p align="justify"> &emsp;&emsp; É demonstrado através de um plano, como é feita a gerência de requisitos hoje, dentro da equipe de desenvolvimento da Legal Labs. Este artefato auxiliará no mapeamento de estratégias de melhorias, através da analise dos atributos dos requisitos utilizados por eles, além da rastreabilidade e uso do backlog.</p>
+
+## 8. Riscos do Projeto
 <p align="justify"> &emsp;&emsp; Por se tratar de uma empresa nova no mercado, com características de Startup e trabalhando em um contexto muito complicado no Brasil, o contexto Jurídico, a Legal Labs possui diversos riscos referentes aos seus produtos e seu crescimento nessa área.</p>
 <p align="justify"> &emsp;&emsp; Diante disso, os principais riscos enfrentados pela empresa são: falha nos processos de desenvolvimento de software; projetos feitos às pressas com desenvolvimento rápido e sem metodologia; produto desenvolvido pode não sustentar os custos dos projetos; gerência de equipe não é suficiente; queda nos níveis de qualidade do produto devido à não utilização de metodolodias apropriadas para o desenvolvimento de softwares; necessidade do contexto é muito ampla.</p>
 <p align="justify">  &emsp;&emsp; Todo o processo de análise de riscos e propostas de mitigação e controle dos mesmos, com acompanhamento de seus impactos e probabilidades de ocorrência, bem como outros riscos menores sobre o projeto serão relatados no Plano de Gerênciamento de Riscos.</p>
 
-## 8. Resumo do cronograma
+## 9. Resumo do cronograma
 
 <p align="justify"> &emsp;&emsp; O cronograma seguirá dentro do padrão de trabalho do DMAIC, inicialmente foi construído uma EAP e Roadmaps para cada área para guiar e nivelar a visão do grupo sobre o projeto, logo em seguida veio este presente artefato e em sequência serão montados os Planos Estratégicos e artefatos validados para cada área. Após a fase de definição, todas as atividades seguintes ainda serão planejadas sendo elas, medição, análise, melhora e controle.</p>
 
-## 9. Lista das partes interessadas
+## 10. Lista das partes interessadas
 
 <p align="justify"> &emsp;&emsp; Os tópicos seguintes elicitam as partes interessadas sobre o presente trabalho.</p>
 
@@ -92,14 +98,14 @@
 | Desenvolvedores  | Desenvolvedores da <i>startup Legal Labs.</i>  |  Melhoria na produtividade e na qualidade de desenvolvimento. |  Seguir as melhorias propostas. |
 | Orientadora  | Professora da matéria Processo de <i>Software</i> da UnB. | Que os alunos aprendam e entendam os pontos passados na matéria.  | Orientar a equipe de melhoria  |
 
-## 10. Requisitos para aprovação do Processo
+## 11. Requisitos para aprovação do Processo
 
 * Não atrasamento de entregas;
 * Optimização no desenvolvimento;
 * Assegurar a verificação e validação de todas as funcionalidades e artefatos;
 * Facilitação na manutenção e evolução do produto.
 
-## 11. Responsável pela autorização do Processo
+## 12. Responsável pela autorização do Processo
 <p align="justify"> &emsp;&emsp; Desenvolvedores da empresa e orientadora da matéria.</p>
 
 ## Referências bibliográficas
