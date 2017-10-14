@@ -125,7 +125,7 @@
 | RN17 | Escopo/objetivos pouco claro ou equivocados | Muito alta | Muito alto |
 | RN18 | Introdução de nova tecnologia | Alta | Muito baixo |
 | RN19 | Falta de conhecimento/habilidades necessárias para o projeto | Alto | Baixo |
-| RN20 | Projetos de multiplos fornecedores | Muito alta | Alto |
+| RN20 | Projetos de múltiplos fornecedores | Muito alta | Alto |
 | RN21 | Assunto novo ou não familiar | Médio | Médio |
 | RN22 | Falta de comprometimento da alta gerência | Alto | Alto |
 | RN23 | Falta de obter comprometimento do cliente | Baixo | Alto |
@@ -151,10 +151,23 @@
 | RN07 | Treinamentos ou contratação de pessoal especializado na área |
 | RN08 | Garantiar um planejamento coerente dos custos |
 | RN09 | Criar processos concisos que colabore na organização de toda equipe e maior adesão às metodologias definidas |
-| RN10 | Adequar ou utilizar novas ferramentas coerentes às necessidades do projeto/produto |
+| RN10 | Adequar ou utilizar novas ferramentas que atendam as necessidades do projeto/produto |
 | RN11 | Manter a equipe sempre motivada |
 | RN12 | Contratar pessoal qualificado ou treinar a equipe já envolvida |
-| RN13 | Contratar pessoal qualificado ou treinar a equipe já envolvida |
+| RN13 | Contratar pessoal qualificado ou treinar o líder do projeto |
+| RN14 | Criar um plano coerente de gerenciamento e controle à mudanças |
+| RN15 |  Planejamento coerente do projeto e adequado às necessidades |
+| RN16 |  Criar artefatos completos e sucintos de gerenciamento de requisitos |
+| RN17 | Documentação clara e concisa | 
+| RN18 |  Treinamento e capacitação da equipe para se adequar à nova tecnologia | 
+| RN19 | Treinamento e capacitação da equipe | 
+| RN20 | Gestão coerente dos projetos existentes e futuros |
+| RN21 | Realizar estudo de caso sobre os novos temas/assuntos |
+| RN22 | Reorganizar a equipe, definir metas, manter a equipe motivada |
+| RN23 | Atender prazos de entrega, equipe mais compromissada com o projeto |
+| RN24 | Criar um plano coerente de gerenciamento e controle à mudanças |
+| RN25 | Flexibilidar a equipe atribuindo mais responsabilidades/poderes ou contratar pessoal especializado |
+| RN26 | Melhorar a organização da equipe |
 
 
 # 8. Referências
