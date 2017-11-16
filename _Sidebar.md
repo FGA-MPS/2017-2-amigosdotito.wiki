@@ -24,6 +24,8 @@
 
 - [Plano de Gerência de Projeto](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Ger%C3%AAncia-de-Projeto)
 
+- [Processo](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Gerenciamento-de-Projeto)
+
 # Gerência de Riscos
 
 
