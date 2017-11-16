@@ -1,11 +1,23 @@
 # Definir
-Perguntas
+- What is the problem?
+- Whats is the scope?
+- What key metric is important?
+- Who are the stakeholders?
 
 # Mensurar
-Perguntas
+- What data is available?
+- Is the data accurate?
+- How should we stratify the data?
+- What graphs should we make? 
 
 # Analisar
-Perguntas
+- What are the root causes os the problem?
+- Have the root causes been verified?
+- Where should we focus our efforts?
+- What clues have we uncovered?
 
 # Propor Melhorias
-Perguntas
+- Do we have the right solutions?
+- How will we verify the solutions work?
+- Have the solutions been piloted?
+- Have we reduced variation?
