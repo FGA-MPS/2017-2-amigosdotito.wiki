@@ -4,7 +4,7 @@
 "O objetivo principal nesta fase é simplesmente anotar o que atualmente conhecemos sobre o problema, definir objetivos e definir a afirmação do problema" ([CHANDEL, ROHIT and KUMAR, SANTOSH, 2016](http://www.erpublications.com/uploaded_files/download/download_27_02_2016_15_58_11.pdf))
 
 - Qual é o problema?
-Como é possível observar no [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura), problema referente à solução técnica é a **falta de aderência do processo de solução técnica**.
+Como é possível observar no [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura), problema referente à solução técnica é a **falta de aderência constante do processo de solução técnica**.
 
 - Qual é o Escopo?
 
@@ -40,20 +40,27 @@ Para analisar o problema, foram coletados dados dos números de commits e linhas
  Uma análise mais visual pode ser realizada pelo gráfico abaixo.
 ![commits](https://i.imgur.com/WnpKzYN.png)
 
-- Is the data accurate?
-- How should we stratify the data?
-- What graphs should we make? 
+Com essas informações, foi possível concluir que o processo de solução técnica existente na _StartUp_ não é seguido a risca, pois a variação de algumas das atividades do processo se mostra totalmente discrepante do ponto de vista sequencial.
 
 # Analisar
-- What are the root causes os the problem?
+- Quais são as causas deste problema?
+
+Para identificar as causas, montou-se um diagrama de causa-efeito com algumas das áreas de maior causa do problema.
 ![fishbone](https://i.imgur.com/9F0r45Q.png)
-- Have the root causes been verified?
-- Where should we focus our efforts?
+
+- Onde devemos focar nosso esforço?
+Para responder tal pergunta, foi criado um diagrama de pareto.
+
 ![pareto](https://i.imgur.com/kyh0h6L.png)
-- What clues have we uncovered?
+
+- Quais pistas foram encontradas?
+Com o diagrama de pareto foi possível observar que a regra do 80/20 se aplica às questões de Tempo do processo.
 
 # Propor Melhorias
-- Do we have the right solutions?
-- How will we verify the solutions work?
-- Have the solutions been piloted?
-- Have we reduced variation?
+Tendo em vista as causas mais influentes do problema, foram propostas medidas para tentar minimizar tais causas. A tabela abaixo explicita tais ações.
+
+|Causa|Ação|
+|:--:|:--:|
+|Falta de um Cronograma|Criação e manutenção de um cronograma por parte do desenvolvedor sênior da equipe.|
+|Sobrecarga de Demanda|Demandas que não constem no cronograma deverão ser aguardadas ou deverão ser contabilizadas como hora extra|
+|Mudança repentina de Entrega|Mudanças repentinas de Entrega que burlem o cronograma deverão ser aceitas por todo o time de desenvolvimento.|
