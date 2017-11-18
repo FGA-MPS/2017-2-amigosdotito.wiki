@@ -64,3 +64,6 @@ Tendo em vista as causas mais influentes do problema, foram propostas medidas pa
 |Falta de um Cronograma|Criação e manutenção de um cronograma por parte do desenvolvedor sênior da equipe.|
 |Sobrecarga de Demanda|Demandas que não constem no cronograma deverão ser aguardadas ou deverão ser contabilizadas como hora extra|
 |Mudança repentina de Entrega|Mudanças repentinas de Entrega que burlem o cronograma deverão ser aceitas por todo o time de desenvolvimento.|
+
+Para representar melhor as ações propostas, foi elaborado um modelo TO-BE.
+![to-be](https://i.imgur.com/2UerTw5.png)
