@@ -1,11 +1,13 @@
 # Planejamento da Equipe
 
-**Definir**
-
 - [Cronograma](https://docs.google.com/spreadsheets/d/1sQm_h76XONkKAMEPlonAADbMs8c99mvz4hRoR3HjBB4/edit?usp=sharing)
 - [DMAIC](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/DMAIC)
 - [Entrevista](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Entrevista)
 - [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura)
+
+# Relatórios de Melhoria
+
+- [https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Solu%C3%A7%C3%A3o-T%C3%A9cnica](Relatório de Solução Técnica)
 
 # Desenvolvimento de Requisitos
 
