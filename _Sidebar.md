@@ -7,7 +7,7 @@
 
 # Relatórios de Melhoria
 
-- [https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Solu%C3%A7%C3%A3o-T%C3%A9cnica](Relatório de Solução Técnica)
+- [Relatório de Solução Técnica](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Solu%C3%A7%C3%A3o-T%C3%A9cnica)
 
 # Desenvolvimento de Requisitos
 
