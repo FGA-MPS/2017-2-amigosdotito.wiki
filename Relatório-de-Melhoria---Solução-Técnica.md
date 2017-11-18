@@ -4,7 +4,7 @@
 "O objetivo principal nesta fase é simplesmente anotar o que atualmente conhecemos sobre o problema, definir objetivos e definir a afirmação do problema" ([CHANDEL, ROHIT and KUMAR, SANTOSH, 2016](http://www.erpublications.com/uploaded_files/download/download_27_02_2016_15_58_11.pdf))
 
 - Qual é o problema?
-Como é possível observar no [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura), problema referente à solução técnica é a **falta de aderência constante do processo de solução técnica**.
+Como é possível observar no [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura), o problema geral referente à solução técnica é a **falta de aderência constante do processo de solução técnica**.
 
 - Qual é o Escopo?
 
