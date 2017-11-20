@@ -1,8 +1,8 @@
 # Introdução
-Este presente documento tem como objetivo explanar sobre a aplicação da metodologia DMAIC sobre a _StartUp_ Legal Labs, mais precisamente na área interna de verificação e validação de _software_.
+<p align="justify">&emsp;&emsp;Este presente documento tem como objetivo explanar sobre a aplicação da metodologia DMAIC sobre a _StartUp_ Legal Labs, mais precisamente na área interna de verificação e validação de _software_.</p>
 
 # Definir
-Essa etapa tem o objetivo principal de definir e tomar nota dos passos que são tomados atualmente pela organização em questão, de forma a conhecer e entender melhor o que pode estar de errado no processo da empresa [[1, 2]](#referencias). Para atingir tal objetivo é comum tentar responder algumas questões, assim como, desenvolver um processo "_As-Is_".
+<p align="justify">&emsp;&emsp;Essa etapa tem o objetivo principal de definir e tomar nota dos passos que são tomados atualmente pela organização em questão, de forma a conhecer e entender melhor o que pode estar de errado no processo da empresa [[1, 2]](#referencias). Para atingir tal objetivo é comum tentar responder algumas questões, assim como, desenvolver um processo "_As-Is_".</p>
 
 ### Qual o problema?
 Como foi apresentado no [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura), o problema geral da organização, na área de verificação e validação, é a **falta de planejamento de qualidade e testes em geral**.
@@ -54,8 +54,17 @@ Apenas os dados coletados pela equipe de melhoria podem ser ditos confiáveis, j
 
 
 # Analisar
-- What are the root causes os the problem?
-- Have the root causes been verified?
+<p align="justify">&emsp;&emsp;Nessa fase é onde são verificadas e analisadas as principais causas dos problemas levantados e todos os dados de projetos obtidos até o momento, dando então, suporte para a geração de uma prospota de melhoria.</p>
+
+### Qual é a causa raiz do problema ? Ela foi verificada ?
+<p align="justify">&emsp;&emsp;Para encontrar a causa raiz do problema central e ter uma forma que comprove a veracidade desta análise, primeiro levantamos todas as possíveis causas que influenciaram para originar o problema, para tal atividade utilizamos como ferramenta de análise o Diagrama Fishbone, elucidado logo abaixo:</p>
+
+IMAGEM DO DIAGRAMA
+
+Causa Raiz: ()
+
+<p align="justify">&emsp;&emsp;O diagrama pôde ser elaborada partir de um pequeno _brainstorming_, onde foram definidas todas as áreas que estavam mais cotadas a influenciarem a área de Ver & Val. Cada causa levantada dentro de cada vertente do diagrama foi destrinchada utilizando-se do método 5 Why's. Felizmente cada causa teve no máximo 2 níveis, sendo assim, houve maior facilidade na busca de uma causa raiz.</p>;
+
 - Where should we focus our efforts?
 - What clues have we uncovered?
 
