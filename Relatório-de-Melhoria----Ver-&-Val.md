@@ -1,8 +1,8 @@
 # Introdução
-<p align="justify">&emsp;&emsp;Este presente documento tem como objetivo explanar sobre a aplicação da metodologia DMAIC sobre a _StartUp_ Legal Labs, mais precisamente na área interna de verificação e validação de _software_.</p>
+Este presente documento tem como objetivo explanar sobre a aplicação da metodologia DMAIC sobre a _StartUp_ Legal Labs, mais precisamente na área interna de verificação e validação de _software_.
 
 # Definir
-<p align="justify">&emsp;&emsp;Essa etapa tem o objetivo principal de definir e tomar nota dos passos que são tomados atualmente pela organização em questão, de forma a conhecer e entender melhor o que pode estar de errado no processo da empresa [[1, 2]](#referencias). Para atingir tal objetivo é comum tentar responder algumas questões, assim como, desenvolver um processo "_As-Is_".</p>
+Essa etapa tem o objetivo principal de definir e tomar nota dos passos que são tomados atualmente pela organização em questão, de forma a conhecer e entender melhor o que pode estar de errado no processo da empresa [[1, 2]](#referencias). Para atingir tal objetivo é comum tentar responder algumas questões, assim como, desenvolver um processo "_As-Is_".
 
 ### Qual o problema?
 Como foi apresentado no [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura), o problema geral da organização, na área de verificação e validação, é a **falta de planejamento de qualidade e testes em geral**.
@@ -63,7 +63,7 @@ IMAGEM DO DIAGRAMA
 
 Causa Raiz: ()
 
-<p align="justify">&emsp;&emsp;O diagrama pôde ser elaborada partir de um pequeno _brainstorming_, onde foram definidas todas as áreas que estavam mais cotadas a influenciarem a área de Ver & Val. Cada causa levantada dentro de cada vertente do diagrama foi destrinchada utilizando-se do método 5 Why's. Felizmente cada causa teve no máximo 2 níveis, sendo assim, houve maior facilidade na busca de uma causa raiz.</p>;
+<p align="justify">&emsp;&emsp;O diagrama pôde ser elaborada partir de um pequeno <i>brainstorming</i>, onde foram definidas todas as áreas que estavam mais cotadas a influenciarem a área de Ver & Val. Cada causa levantada dentro de cada vertente do diagrama foi destrinchada utilizando-se do método 5 Why's. Felizmente cada causa teve no máximo 2 níveis, sendo assim, houve maior facilidade na busca de uma causa raiz.</p>;
 
 - Where should we focus our efforts?
 - What clues have we uncovered?
