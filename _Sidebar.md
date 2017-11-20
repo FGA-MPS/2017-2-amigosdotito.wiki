@@ -9,6 +9,9 @@
 
 - [Relatório de Solução Técnica](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Solu%C3%A7%C3%A3o-T%C3%A9cnica)
 
+ - [Relatório de Gerência de Projeto](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Ger%C3%AAncia-de-Projeto)
+
+ - [Relatório de Gerência de Riscos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Ger%C3%AAncia-de-Riscos)
 # Desenvolvimento de Requisitos
 
 - [Gerência Interna de Requisitos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Gerencia-requisitos)
@@ -60,7 +63,3 @@
 **Melhorar**
 
 **Controlar**
-
-
-
-
