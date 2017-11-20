@@ -19,8 +19,10 @@ Esse processo tem dois pontos interessantes a serem anotados: ele demanda muito 
 
 ### Quais métricas são importantes?
 As métricas importantes adotadas para esta área foram duas:
-1. O número de defeitos e erros no sistema;
+1. O número de defeitos no sistema;
+  - Visto que a verificação de uma nova funcionalidade é feita apenas por revisão, assim como a validação com o Cliente.
 2. Tempo de integração de uma funcionalidade, a partir do momento de dada como encerrada.
+  - Dado que, a revisão é feita por qualquer outro desenvolvedor que não tenha produzido a funcionalidade e que muitas das funcionalidades feitas são de tamanho consideravel, muitas vezes o tempo de integração de uma nova funcionalidade se torna um impecilho para o cliente.
 
 ### Quem são as partes interassadas?
 
@@ -38,15 +40,18 @@ Como na organização não é feita quaisquer coleta de métricas, não foi poss
 
 Para a coleta dos dados sobre o tempo de integração foram analisados os registros de abertura de _merge requests_, atos de intergração e contabilizada a sua diferença. A planilha de coleta pode ser verificada [aqui](https://docs.google.com/spreadsheets/d/1iw8ngP17SlFqgO3IVwbVu1SH_fjlz0l6Azl9DRetRRw/edit?usp=sharing).
 
+Para a coleta de defeitos no sistema cogitou-se a possibilidade de retomar pontos no sistema onde se teve cada acréscimo de funcionalidade e reavaliar o sistema junto ao cliente. Porém essa estratégia tomaria muito tempo, recurso que o cliente não possuia. Dessa forma, a técnica utilizada para a coleta dessa métrica foi escolher 3 funcionalidades críticas para realizar uma reavaliação com o cliente, após o ponto de integração dessas funcionalidades.
 
 
 ### O dado é preciso?
-Apenas os dados coletados pela equipe de melhoria podem ser ditos confiáveis, já que não há controle ou coleta de métricas por parte da organização. Porém, mesmo com essa afirmação não podemos garantir que todas as coletas sobre números de defeitos e erros foram suficientes para expor todas as ocorrencias, já que a coleta foi feita de forma informal e rápida com a organização, uma vez que ela não dispunha de muito tempo livre.
+Apenas os dados coletados pela equipe de melhoria podem ser ditos confiáveis, já que não há controle ou coleta de métricas por parte da organização. Porém, mesmo com essa afirmação não podemos garantir que todas as coletas sobre números de defeitos foram suficientes para expor todas as ocorrencias, já que a coleta foi feita de forma informal e rápida com a organização, uma vez que ela não dispunha de muito tempo livre.
 
 ### Que gráficos podemos fazer?
 
 ![Tempo de integração](img/tempo_integracao.png)
 <center>Tempo de integração coletado para 81 funcionalidades integradas.</center>
+
+
 
 # Analisar
 - What are the root causes os the problem?
