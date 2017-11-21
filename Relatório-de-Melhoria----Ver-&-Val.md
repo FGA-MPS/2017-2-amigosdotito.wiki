@@ -50,13 +50,17 @@ Apenas os dados coletados pela equipe de melhoria podem ser ditos confiáveis, j
 
 ### Que gráficos podemos fazer?
 
-Para a área de verificação e validação foi possível coletar os dados de cada métrica juntamente com a equipe de desenvolvimento da _StartUp_ e seu Cliente. Dessa forma conseguiu-se criar dois gráficos, o primeiro sendo a análise do tempo de integração de 81 funcionalidades, durante o período de 7 meses.
+Para a área de verificação e validação foi possível coletar os dados de cada métrica juntamente com a equipe de desenvolvimento da _StartUp_ e seu Cliente. Dessa forma conseguiu-se criar três gráficos, o primeiro sendo a análise do tempo de integração de 81 funcionalidades, durante o período de 7 meses.
 
 ![Tempo de integração](img/tempo_integracao.png)
 <center>Tempo de integração coletado para 81 funcionalidades integradas.</center></br>
 
+O segundo gráfico é referente à contagem de ocorrências sobre o tempo de integração, onde pode-se verificar que existem 44 ocorrências de integração que duraram até 2 dias e 37 que duraram mais que isso, o que contabiliza 45% do total de funcionalidades.
 
-O segundo gráfico construído foi de acordo com a primeira métrica (quantidade de defeitos no sistema), onde, devido a intempestividades foi possível coletar dados apenas de 3 pontos do sistema, os quais possuiam a integração das funcionalidades mais críticas.
+![Histograma do tempo de integração](img/histograma_tempo_integracao.png)
+<center>Contagem do tempo de integração coletado.</center></br>
+
+O terceiro gráfico construído foi de acordo com a primeira métrica (quantidade de defeitos no sistema), onde, devido a intempestividades foi possível coletar dados apenas de 3 pontos do sistema, os quais possuiam a integração das funcionalidades mais críticas.
 
 ![Funcionalidades críticas](img/funcionalidades_criticas.png)
 <center>Quantidade de defeitos por funcionalidade crítica.</center></br>
