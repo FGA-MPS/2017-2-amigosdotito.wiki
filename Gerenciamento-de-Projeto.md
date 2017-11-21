@@ -7,7 +7,8 @@
 ----
 
 ## 1. Processo
-![]()
+![gerenciamento](https://user-images.githubusercontent.com/15203823/33088191-14464a74-ced4-11e7-8221-e5a470d82644.png)
+Fonte: Autoral
 
 ## 2. Descrição
 
