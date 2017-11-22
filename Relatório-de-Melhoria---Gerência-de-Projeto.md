@@ -10,7 +10,7 @@
 ### Qual o escopo?
 <p align="justify">&emsp;&emsp;Para representar o escopo da atividade de gerência de projeto, foi modelado um mapeamento de processos As-Is.</p>
 
-![gerenciamento](https://user-images.githubusercontent.com/15203823/33088191-14464a74-ced4-11e7-8221-e5a470d82644.png)
+![Processo As-Is de Gerência de Projeto](img/processo-gerencia-projetos.png)
 <center>Fonte: Autoral</center>
 
 
@@ -52,7 +52,7 @@
 
 <p align="justify">&emsp;&emsp;Para encontrar a causa raiz do problema central e ter uma forma que comprove a veracidade desta análise, primeiro levantamos todas as possíveis causas que influenciaram para originar o problema, para tal atividade utilizamos como ferramenta de análise o Diagrama <i>Fishbone</i>, elucidado logo abaixo:</p>
 
-![Diagrama Ishikawa Gerência de Projeto]()
+![Diagrama Ishikawa Gerência de Projeto](img/fishbone-gerencia-projetos.png)
 <center>Diagrama de Ishikawa/Fishbone para o problema de Gerência de Projeto.</center>
 
 ### Onde devemos focar nosso esforço?
@@ -61,6 +61,7 @@
 
 
 ### Quais pistas foram encontradas?
+<p align="justify">&emsp;&emsp;Com as causas levantadas para o problema em questão, foi visto que tanto a área de Pessoas, quanto a de Método, necessitam de atenção urgente, porém a nível de foco é melhor atacar primeiramente a área de Método, após a resolução da causa raiz identificada. Sendo que a causa raiz, "Falta de gerente de projeto" é relativamente simples de se solucionar para esse problema, que apesar de se mostrar ser uma ação que pode prejudicar a StartUp ainda em seus primeiros passos, pode significar um passo para a melhora de seu produto e satisfação de seus clientes. </p>
 
 # Propor Melhorias
 
