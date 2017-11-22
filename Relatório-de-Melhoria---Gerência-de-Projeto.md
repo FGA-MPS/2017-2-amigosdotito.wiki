@@ -92,9 +92,8 @@ Essa etapa é onde soluções são criadas e testadas utilizando de técnicas va
 |Métrica|Descrição|Indicadores|Periodicidade|
 |:-----:|:--------|:----------|:-----------:|
 | Alocação de gerente. | Contratação de gerente de projetos com experiência de mercado. | "Bom" para gerente alocado; "Ruim" para gerente não alocado. | Uma semana após a implementação da proposta de melhoria. | 
-|Volume de trabalho por hora de cada dev.|Volume baseado no tamanho da issue que cada dev está trabalhando e nas quantidades de diferentes issues que ele trabalha.| |A cada semana.|
-| Mudança de necessidade de mercado. | Interrupção de um projeto baseado na mudança de foco e/ou prioridades do CEO. | "Bom" se não houver mudanças até a conclusão do projeto; "Ruim" se houver abandono de um projeto já iniciado para começar um novo. |  |    
-
+|Volume de trabalho por hora de cada dev.|Volume baseado no tamanho da issue que cada dev está trabalhando e nas quantidades de diferentes issues que ele trabalha.| Tempo estrapolado calculado pela ferramenta de folha de ponto Jibble. "Bom" se não extrapolar as 25h/semanais; "Médio" entre 1 e 5h a mais. "Ruim" mais que 5h. | A cada semana.|
+| Mudança de necessidade de mercado. | Interrupção de um projeto baseado na mudança de foco e/ou prioridades do CEO. | "Bom" para 1 mudança a cada 2 semanas. "Médio" para 1 mudança a cada semana. "Ruim" mais de 1 mudança por semana. | Tempo até a entrega da próxima versão do produto |    
 
 
 ### As soluções foram implantadas?
