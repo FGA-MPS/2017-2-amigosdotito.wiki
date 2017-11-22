@@ -20,17 +20,38 @@ Fonte: Autoral
 
 ### Quais as métricas importantes?
 
+As métricas importantes adotadas para esta área foram:
 
+1. Estabilidade dos Requisitos ([ALI, 2006](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.136.8049&rep=rep1&type=pdf))
+
+Sua formula é: N / M
+
+Onde: N = Número total de requisitos no início do projeto e M = Número total de requisitos no final do projeto
+
+Esta métrica foi utilizada para analisar quantitativamente o número de requisitos excedentes no fim do desenvolvimento de um projeto. Seu resultado mostra a discrepância entre o número inicial e o final dos mesmos, mostrando a eficiência da Engenharia de Requisitos do projeto medido. Além disso, podemos aferir através de sua análise, se a equipe de desenvolvimento teve esforço excedente e, consequentemente, se teve mais horas de trabalho alocadas à produção do software.
 
 ### Quem são as partes interassadas?
 
+| Interessado  | Descrição  | Expectativa  | Responsabilidades  |
+|---|---|---|---|
+| Desenvolvedores  | Desenvolvedores da <i>startup Legal Labs.</i>  |  Melhoria na produtividade e na qualidade de desenvolvimento. |  Seguir as melhorias propostas. |
+| Cliente  | Parte que valida o _software_ a partir de suas necessidades.  |  Melhoria na qualidade e conformidade do sistema. |  Validar o software a partir de suas necessidades. |
+
 # Mensurar
+
+O objetivo principal nesta fase é coletar dados pertinentes ao escopo do problema. Neste caso, mais especificamente na área de Gerência de Requisitos.
 
 ### Quais dados estão disponíveis?
 
 ### O dado é preciso?
+Não há controle ou coleta de métricas por parte da organização, mas a equipe de desenvolvimento se predispôs a coletar os valores e passar para a equipe de melhoria. Assim, os dados coletados foram suficientes para fazer as medições e realizar as análises.
 
 ### Que gráficos podemos fazer?
+
+Para a Gerência de Requisitos, foi possível coletar os dados da métrica juntamente com os stakeholders da _StartUp_ para apenas um determinado software, que é o "Peticionador". Com isso, foi criado um gráfico referentes à métrica relacionada aos requisitos do projeto.
+
+![Tempo de integração](img/meta-chart.jpeg)
+<center>Quantidade de Requisitos do <i>software</i> "Peticionador"</center></br>
 
 # Analisar
 
