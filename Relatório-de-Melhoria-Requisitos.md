@@ -1,22 +1,22 @@
 # Introdução
 
-Este presente documento tem como objetivo explanar sobre a aplicação da metodologia DMAIC sobre a StartUp Legal Labs. Mais precisamente na área interna de Requisitos de Software, com base na aplicação do método SCAMPI.
+<p align="justify">Este presente documento tem como objetivo explanar sobre a aplicação da metodologia DMAIC sobre a StartUp Legal Labs. Mais precisamente na área interna de Requisitos de Software, com base na aplicação do método SCAMPI.</p>
 
 # Definir
 
 ### Qual o problema?
 
-O problema principal da organização relacionado à Engenharia de Requisitos é **O Time de Desenvolvimento sobrecarregado com tarefas relacionadas à Gerência de Projeto**. Dentro da Startup, como os requisitos são muito voláteis e instáveis, e por não haver uma gerência de requisitos, os desenvolvedores perdem muito tempo com a abstração de informações, onde poderiam estar produzindo em suas área específica.
+<p align="justify">O problema principal da organização relacionado à Engenharia de Requisitos é **O Time de Desenvolvimento sobrecarregado com tarefas relacionadas à Gerência de Projeto**. Dentro da Startup, como os requisitos são muito voláteis e instáveis, e por não haver uma gerência de requisitos, os desenvolvedores perdem muito tempo com a abstração de informações, onde poderiam estar produzindo em suas área específica.</p>
 
 ### Qual o escopo?
 
-Para responder a questão citada, foi modelado, junto com a empresa, um esboço do processo **As-Is**, onde foram mapeados alguns problemas presentes.
+<p align="justify">Para responder a questão citada, foi modelado, junto com a empresa, um esboço do processo **As-Is**, onde foram mapeados alguns problemas presentes.</p>
 
 ![as-is](img/as-is-requisitos.jpg)
 Fonte: Autoral
 
-O processo inicia-se com uma entrevista informal com o cliente e segue com uma elicitação, também informal, feita apenas pelo entrevistador. Durante a fase de elicitação pode haver ou não funcionalidades novas, alterando o escopo do projeto.
-Após esssa elicitação os requisitos são passados para a equipe de desenvolviemnto que as priorizam, de forma informal, e em seguida as implementam. Após isso que é checado com o cliente se existe uma necessidade de alteração e o processo pode voltar para a implementação, caso haja alterações, ou se encerrar.
+<p align="justify">O processo inicia-se com uma entrevista informal com o cliente e segue com uma elicitação, também informal, feita apenas pelo entrevistador. Durante a fase de elicitação pode haver ou não funcionalidades novas, alterando o escopo do projeto.</p>
+<p align="justify">Após esssa elicitação os requisitos são passados para a equipe de desenvolviemnto que as priorizam, de forma informal, e em seguida as implementam. Após isso que é checado com o cliente se existe uma necessidade de alteração e o processo pode voltar para a implementação, caso haja alterações, ou se encerrar.</p>
 
 ### Quais as métricas importantes?
 
@@ -36,7 +36,7 @@ Após esssa elicitação os requisitos são passados para a equipe de desenvolvi
 
 ### Quais são as causas deste problema?
 
-Para identificar as causas, montou-se um diagrama de causa-efeito com algumas das áreas de maior causa do problema.
+<p align="justify">Para identificar as causas, montou-se um diagrama de causa-efeito com algumas das áreas de maior causa do problema.</p>
 ![fishbone](./Fishbone_Requisitos.jpg)
 
 ### Onde devemos focar nosso esforço?
