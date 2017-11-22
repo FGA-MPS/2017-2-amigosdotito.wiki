@@ -43,9 +43,6 @@
 ### O dado é preciso?
 <p align="justify">&emsp;&emsp;Sim, uma vez que foram realizadas com os próprios desenvolvedores da empresa. A entrevista pode ser acessada <a href="https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Entrevista">aqui</a>.</p>
 
-### Que gráficos podemos fazer?
-
-
 # Analisar
 
 ### Quais são as causas deste problema? 
@@ -67,7 +64,35 @@ Causa Raiz: **Falta de gerente de projeto**.
 
 # Propor Melhorias
 
-### Do we have the right solutions?
-### How will we verify the solutions work?
-### Have the solutions been piloted?
-### Have we reduced variation?
+
+Essa etapa é onde soluções são criadas e testadas utilizando de técnicas validadas.
+
+<p align="justify">&emsp;&emsp;Para os problemas encontrados, criou-se uma tabela onde pôde-se explicitar ações para mitigar as causas identificadas.</p>
+
+|Causa|Ação|
+|:---:|:--|
+|Falta de gerente de projeto. |Buscar por meio do time se alguém possui contato de um gerente para suprir a necessidade. Caso não exista essa possibilidade abrir uma chamada pública para o cargo de gerente de projetos de software.|
+|Equipe submissa.|Diminuir a influência do CEO sobre o time, sendo que as ordens e pedidos sejam filtrados pelo gerente. Criar dinâmicas em que o time tenha que tomar decisões juntamente com a liderança da organização.|
+|Equipe sobrecarregada.|Definir responsabilidades entre os membros da equipe dividindo papéis.|
+|Falta de adesão ao processo. |Time, juntamente com o gerente, criar medidas de engajamento para motivar o time a aderir ao processo. Entrar em acordo com o CEO/Cliente e gerente para que o time tenha momentos para lidar com mudanças de requisitos e validação de funcionalidades.|
+|Sem metodologia definida.|Definir uma metodologia híbrida que se ajuste as necessidades da _StartUp_. Uma sujestão é a utilização do _Lean StartUp_ juntamente com características do _Scrum_ para gerencia.|
+| Prazos curtos de entrega. | Melhorar o planejamento do tempo de cada projeto. |
+| Pouca verba. | Conseguir mais investidores, alocar um membro da equipe para liderar a gerência de riscos. | 
+| Mudança de necessidade do mercado. | Realizar um estudo mais profundo e encontrar os pontos de convergência dentro dos possíveis clientes para minimizar o impacto das mudanças. |
+
+
+### Temos as soluções corretas?
+
+<p align="justify">&emsp;&emsp;Segundo trabalhos na área <a href="#referencias">[1, 2, 3]</a>, um gerente de projeto é de suma importância para a sobrevência de uma empresa e sua vantagem competitiva no mercado. Para o contexto proposto a importância de um gerente de projeto está mais ligada com em organizar e direcionar a equipe para seguir um processo de desenvolvimento de software a ser proposto, focado mais em dar suporte ao time para solucionar as causas identificadas.</p>
+
+### Como vamos verificar as soluções em ação?
+
+### As soluções foram implantadas?
+
+<p align="justify">&emsp;&emsp;As soluções não foram implantadas devido ao momento crítico que a organização vive hoje. Ela esta enfrentando uma competição no mercado em que deve demonstrar capacidade de desenvolvimento em pouco tempo. Devido a esse fato, ela não se mostrou aberta a modificar, ou implantar soluções em seu atual processo, já que isso poderia causar uma quebra de cultura ou quebra de ritmo do time. Portanto a organização optou por não adotar as soluções de pronto e esperar por um momento mais calma.</p>
+
+# Referências
+
+- [1] Rabechini Junior, Roque, and Marly Monteiro de Carvalho. "Perfil das competências em equipes de projetos." RAE-eletrônica 2.1 (2003).
+- [2] Russo, Rosaria de Fatima Segger Macri. Tendência empreendedora do gerente de projeto: importância para o sucesso dos projetos. Diss. Universidade de São Paulo, 2007.
+- [3] Robic, André Ricardo, and Roberto Sbragia. "Sucesso em projetos de informatização: critérios de avaliação e fatores condicionantes." Economia & Empresa 2.3 (1995): 4-16.
