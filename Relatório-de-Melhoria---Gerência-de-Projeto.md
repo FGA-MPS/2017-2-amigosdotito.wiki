@@ -1,14 +1,14 @@
 # Introdução
-Este presente documento tem como objetivo explanar sobre a aplicação da metodologia DMAIC sobre a <i>StartUp</i> Legal Labs, mais precisamente na área de gerenciamento de projeto com base na aplicação do método SCAMPI.
+<p align="justify">&emsp;&emsp;Este presente documento tem como objetivo explanar sobre a aplicação da metodologia DMAIC sobre a <i>StartUp</i> Legal Labs, mais precisamente na área de gerenciamento de projeto com base na aplicação do método SCAMPI.</p>
 
 # Definir
-Essa etapa tem o objetivo principal de definir e tomar nota dos passos que são tomados atualmente pela organização em questão, de forma a conhecer e entender melhor o que pode estar de errado no processo da empresa. Para atingir tal objetivo é comum tentar responder algumas questões, assim como, desenvolver um processo "<i>As-Is</i>".
+<p align="justify">&emsp;&emsp;Essa etapa tem o objetivo principal de definir e tomar nota dos passos que são tomados atualmente pela organização em questão, de forma a conhecer e entender melhor o que pode estar de errado no processo da empresa. Para atingir tal objetivo é comum tentar responder algumas questões, assim como, desenvolver um processo "<i>As-Is</i>".</p>
 
 ### Qual o problema?
-Inexistência de Gerência de Projetos. Como explicitado no [Termo de Abertura](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura), os dois maiores problemas encontrados basicamente são a **falta de adesão dos processos** e **falta de planejamento**.
+<p align="justify">&emsp;&emsp;Inexistência de Gerência de Projetos. Como explicitado no <a href="https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Termo-de-Abertura">Termo de Abertura</a>, os dois maiores problemas encontrados basicamente são a <b>falta de adesão dos processos</b> e <b>falta de planejamento</b>.</p>
 
 ### Qual o escopo?
-Para representar o escopo da atividade de gerência de projeto, foi modelado um mapeamento de processos As-Is.
+<p align="justify">&emsp;&emsp;Para representar o escopo da atividade de gerência de projeto, foi modelado um mapeamento de processos As-Is.</p>
 
 ![gerenciamento](https://user-images.githubusercontent.com/15203823/33088191-14464a74-ced4-11e7-8221-e5a470d82644.png)
 <center>Fonte: Autoral</center>
@@ -24,7 +24,7 @@ Para representar o escopo da atividade de gerência de projeto, foi modelado um 
 
 
 ### Quais as métricas importantes?
-As métricas importantes adotadas para a área de gerência de projetos são das próprias sub-áreas que ela engloba.
+<p align="justify">&emsp;&emsp;As métricas importantes adotadas para a área de gerência de projetos são dos próprios subprocessos que ela engloba.</p>
 
 ### Quem são as partes interassadas?
 
@@ -36,12 +36,12 @@ As métricas importantes adotadas para a área de gerência de projetos são das
 # Mensurar
 
 ### Quais dados estão disponíveis?
-Como na organização não é feita quaisquer coleta de métricas, não foi possível utilizar dados históricos precisos para ser feita a análise, dessa forma os dados confiáveis utilizados foram coletados pela equipe de melhoria junto a organização, para esta etapa.
+<p align="justify">&emsp;&emsp;Como na organização não é feita quaisquer coleta de métricas, não foi possível utilizar dados históricos precisos para ser feita a análise, dessa forma os dados confiáveis utilizados foram coletados pela equipe de melhoria junto a organização, para esta etapa.</p>
 
-Para a coleta dos dados e informações foram utilizadas duas técnicas: entrevistas e _brainstorming_.
+<p align="justify">&emsp;&emsp;Para a coleta dos dados e informações foram utilizadas duas técnicas: entrevistas e <i>brainstorming</i>.</p>
 
 ### O dado é preciso?
-Sim, uma vez que foram realizadas com os próprios desenvolvedores da empresa. A entrevista pode ser acessada através deste [link](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Entrevista).
+<p align="justify">&emsp;&emsp;Sim, uma vez que foram realizadas com os próprios desenvolvedores da empresa. A entrevista pode ser acessada <a href="https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Entrevista">aqui</a>.</p>
 
 ### Que gráficos podemos fazer?
 
@@ -50,14 +50,14 @@ Sim, uma vez que foram realizadas com os próprios desenvolvedores da empresa. A
 
 ### Quais são as causas deste problema? 
 
-Para encontrar a causa raiz do problema central e ter uma forma que comprove a veracidade desta análise, primeiro levantamos todas as possíveis causas que influenciaram para originar o problema, para tal atividade utilizamos como ferramenta de análise o Diagrama Fishbone, elucidado logo abaixo:
+<p align="justify">&emsp;&emsp;Para encontrar a causa raiz do problema central e ter uma forma que comprove a veracidade desta análise, primeiro levantamos todas as possíveis causas que influenciaram para originar o problema, para tal atividade utilizamos como ferramenta de análise o Diagrama <i>Fishbone</i>, elucidado logo abaixo:</p>
 
 ![Diagrama Ishikawa Gerência de Projeto]()
 <center>Diagrama de Ishikawa/Fishbone para o problema de Gerência de Projeto.</center>
 
 ### Onde devemos focar nosso esforço?
 
-Para identificarmos onde os esforços deveriam ser focados, utilizamos como base as causas encontradas no diagrama de <i>Ishikawa</i> para realizar a contagem de causas influenciadoras no problema e construir um diagrama de Pareto. Onde, podemos verificar qual área mais afeta o nosso problema. 
+<p align="justify">&emsp;&emsp;Para identificarmos onde os esforços deveriam ser focados, utilizamos como base as causas encontradas no diagrama de <i>Ishikawa</i> para realizar a contagem de causas influenciadoras no problema e construir um diagrama de Pareto. Onde, podemos verificar qual área mais afeta o nosso problema.</p> 
 
 
 ### Quais pistas foram encontradas?
