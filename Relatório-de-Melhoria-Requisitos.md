@@ -74,11 +74,19 @@ Para as métricas relacionadas à Gerência de Requisitos, foi possível coletar
 <p align="justify">Causa Raiz: <b>Volatilidade do Escopo</b>.</p>
 
 ### Onde devemos focar nosso esforço?
+
+<p>Utilizando as causas do Diagrama de <i>Fishbone</i> para identificar onde os esforços deveriam ser focados, foi construido um Diagrama de Pareto para realizar a contagem de quais causas prevalecem no problema. Dessa forma, pode-se ver que a área de "Qualidade" é responsável por mais de 33% de todas as causas. </p>
+
+![Diagrama de Pareto Requisitos](img/pareto-requisitos.png)
+<center>Diagrama de Pareto.</center></br>
+
 ### Quais pistas foram encontradas?
+
+<p align="justify">Com as causas levantadas para o problema de Gerência de Requisitos, foi visto que as áreas de Qualidade e RH devem ser focadas para melhoria o quanto antes. Após resolver a causa raiz, que é a Volatilidade dos Requisitos, o foco a se atacar deve ser a área de Qualidade, que se sobressai em relação a causas de problemas. Além disso, os problemas apontados nesta são bem graves, onde, a não resolução desses problemas pode trazer complicações para a Legal Labs em projetos futuros.</p>
 
 # Propor Melhorias
 
-Utilizando o Diagrama de Ishikawa como referência, foram consideradas as principais causas e propostas medidas para tentar minimizar as mesmas. Essas medidas podem ser observadas na tabela abaixo.
+<p align="justify">Utilizando o Diagrama de Ishikawa como referência, foram consideradas as principais causas e propostas medidas para tentar minimizar as mesmas. Essas medidas podem ser observadas na tabela abaixo.</p>
 
 |Causa|Ação|
 |:--:|:--:|
@@ -87,5 +95,7 @@ Utilizando o Diagrama de Ishikawa como referência, foram consideradas as princi
 |Falta de Rastreabilidade dos Requisitos|Para o correto gerenciamento dos requisitos, deve-se definir uma estratégia de rastreabilidade, atribuindo uma via de mão dupla para as dependências dos requisitos, para obter a visão de produtos gerados e requisitos precursores|
 |Volatilidade dos Requisitos||
 
+<!--
 Com isso, foi elaborado um modelo **TO-BE** para representar de forma visual as ações de melhorias propostas.
+-->
 
