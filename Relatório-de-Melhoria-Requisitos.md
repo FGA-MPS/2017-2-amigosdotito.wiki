@@ -34,10 +34,16 @@ Fonte: Autoral
 
 # Analisar
 
+<p align="justify">Nessa fase é onde são verificadas e analisadas as principais causas dos problemas levantados e todos os dados de projetos obtidos até o momento, dando então, suporte para a geração de uma prospota de melhoria.</p>
+
 ### Quais são as causas deste problema?
 
 <p align="justify">Para identificar as causas, montou-se um diagrama de causa-efeito com algumas das áreas de maior causa do problema.</p>
+
 ![fishbone](./Fishbone_Requisitos.jpg)
+
+<p align="justify">Diagrama de Ishikawa/Fishbone para o problema de Ver. & Val.</p>
+<p align="justify">Causa Raiz: **Time de Desenvolvimento sobrecarregado com tarefas rrelacioandas a gerência**.</p>
 
 ### Onde devemos focar nosso esforço?
 ### Quais pistas foram encontradas?
