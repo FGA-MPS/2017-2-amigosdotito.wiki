@@ -50,18 +50,20 @@
 
 ### Quais são as causas deste problema? 
 
-<p align="justify">&emsp;&emsp;Para encontrar a causa raiz do problema central e ter uma forma que comprove a veracidade desta análise, primeiro levantamos todas as possíveis causas que influenciaram para originar o problema, para tal atividade utilizamos como ferramenta de análise o Diagrama <i>Fishbone</i>, elucidado logo abaixo:</p>
+<p align="justify">&emsp;&emsp;Para encontrar a causa raiz do problema central e ter uma forma que comprove a veracidade desta análise, foram levantadas causas possíveis para o problema em questão, a partir do Diagrama <i>Fishbone</i>, elucidado logo abaixo:</p>
 
 ![Diagrama Ishikawa Gerência de Projeto](img/fishbone-gerencia-projetos.png)
 <center>Diagrama de Ishikawa/Fishbone para o problema de Gerência de Projeto.</center>
 
+Causa Raiz: **Falta de gerente de projeto**.
+
 ### Onde devemos focar nosso esforço?
 
-<p align="justify">&emsp;&emsp;Para identificarmos onde os esforços deveriam ser focados, utilizamos como base as causas encontradas no diagrama de <i>Ishikawa</i> para realizar a contagem de causas influenciadoras no problema e construir um diagrama de Pareto. Onde, podemos verificar qual área mais afeta o nosso problema.</p> 
+<p align="justify">&emsp;&emsp;A partir do diagrama de <i>Ishikawa</i>, as áreas mais afetadas e que merecem foco são: Pessoas e Método, uma vez que possuem causas semelhantes frequentes.</p> 
 
 
 ### Quais pistas foram encontradas?
-<p align="justify">&emsp;&emsp;Com as causas levantadas para o problema em questão, foi visto que tanto a área de Pessoas, quanto a de Método, necessitam de atenção urgente, porém a nível de foco é melhor atacar primeiramente a área de Método, após a resolução da causa raiz identificada. Sendo que a causa raiz, "Falta de gerente de projeto" é relativamente simples de se solucionar para esse problema, que apesar de se mostrar ser uma ação que pode prejudicar a StartUp ainda em seus primeiros passos, pode significar um passo para a melhora de seu produto e satisfação de seus clientes. </p>
+<p align="justify">&emsp;&emsp;Com as causas levantadas para o problema em questão, foi visto que tanto a área de Pessoas, quanto a de Método, necessitam de atenção urgente, Sendo que a causa raiz, "Falta de gerente de projeto" é relativamente simples de se solucionar para esse problema, que apesar de se mostrar ser uma ação que pode prejudicar a StartUp ainda em seus primeiros passos, pode significar um passo para a melhora de seu produto e satisfação de seus clientes, além de influenciar diretamente a área de Método.</p>
 
 # Propor Melhorias
 

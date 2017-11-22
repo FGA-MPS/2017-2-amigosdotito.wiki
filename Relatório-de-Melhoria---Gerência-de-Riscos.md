@@ -82,13 +82,20 @@
 | Causa | Ação |
 |:-----:|:----:|
 
+Para visualizar melhor tais soluções propostas, criou-se um modelo _TO-BE_, onde exemplifica um processo que encaixe as soluções propostas.
 
-### Do we have the right solutions?
+![Processo TO-BE Riscos](img/processo-riscos.png)
+<center>Processo <i>TO-BE</i> proposto.</center>
+
+
+### Temos as soluções corretas?
+
 <p align="justify">&emsp;&emsp;A ideia proposta visa tentar melhorar ou implantar a gestão de Riscos dentro da Legal Labs, mas dizer que isso solucionará os problemas referentes à má gestão de Riscos é difícil.
 A necessidade de um projeto gerenciado, no que diz respeito aos riscos, é de extrema importância e viu-se essa importância em conversa com os desenvolvedores da mesma. Permanecer em um mercado competitivo e em um ambiente de <i>Startup</i> o qual se encontra a Legal Labs, ter um correto controle dos riscos para a empresa é de extrema importância para se manter a frente dos concorrentes e aumentar os níveis de competitividade da empresa, o qual tenta-se preparar a empresa para lidar corretamente com eventuais imprevistos que ocorrem na área de negócios e em um mercado tão instável que é o meio jurídico.</p>
 
-### How will we verify the solutions work?
+### Como vamos verificar as soluções em ação?
 
-### Have the solutions been piloted?
+### As soluções foram implantadas?
+
 <p align="justify">&emsp;&emsp;As soluções não foram implantadas devido ao momento crítico que a organização vive hoje. Ela esta enfrentando uma competição no mercado em que deve demonstrar capacidade de desenvolvimento em pouco tempo. Devido a esse fato, ela não se mostrou aberta a modificar, ou implantar soluções em seu atual processo, já que isso poderia causar uma quebra de cultura ou quebra de ritmo do time. Portanto a organização optou por não adotar as soluções de pronto e esperar por um momento mais calma.</p>
 
