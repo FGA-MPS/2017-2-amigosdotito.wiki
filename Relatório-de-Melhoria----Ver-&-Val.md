@@ -117,11 +117,17 @@ Para visualizar melhor tais soluções propostas, criou-se um modelo _TO-BE_, on
 
 ### Temos as soluções corretas?
 
-<p align="justify">&emsp;&emsp;Segundo a literatura <a href="#referencias">[3, 4, 5]</a>, um gerente de projeto é de suma importância para a sobrevência de uma empresa e sua vantagem competitiva no mercado. Para o contexto proposto a importância de um gerente de projeto está mais ligada com em organizar e direcionar a equipe para seguir um processo de desenvolvimento de software a ser proposto, focado mais em solucionar as causas identificadas.</p>
+<p align="justify">&emsp;&emsp;Segundo trabalhos na área <a href="#referencias">[3, 4, 5]</a>, um gerente de projeto é de suma importância para a sobrevência de uma empresa e sua vantagem competitiva no mercado. Para o contexto proposto a importância de um gerente de projeto está mais ligada com em organizar e direcionar a equipe para seguir um processo de desenvolvimento de software a ser proposto, focado mais em dar suporte ao time para solucionar as causas identificadas.</p>
 
 ### Como vamos verificar as soluções em ação?
 
-<p align="justify">&emsp;&emsp;Para a verificação das soluções implantadas foi criado um plano de qualidade, onde todas as diretrizes para gerência de métricas sobre as soluções propostas aqui estão descritas.</p>
+<p align="justify">&emsp;&emsp;Para a verificação das soluções implantadas foi acordado que a equipe de melhoria estaria presente periodicamente para coletar as métricas propostas e acompanhar o desenvolvimento da organização. Para elucidar melhor tal proposta criou-se a tabela abaixo para explicar cada métrica e como será feito o procedimento de coleta e acompanhamento para cada.</p>
+
+|Métrica|Descrição|Indicadores|Periodicidade|
+|:-----:|:--------|:----------|:-----------:|
+|Número de defeitos no sistema.|Quantidade de defeitos encontrados no sistema.|Até 1 grave, 2 médias, 3 leves ou 4 no total (bom); Até 2 graves, 3 médias, 4 leves ou 5 no total (regular); Maior ou igual a 3 graves, 4 médias, 5 leves ou 6 no total (ruim);   |Após cada integração de uma nova funcionalidade.|
+|Tempo de integração de uma funcionalidade.|Tempo contado a partir do momento da funcionalidade dada como encerrada.|Até 48 horas (bom); Até 120 horas (regular); Mais de 120 horas (ruim).|Após a aceitação de cada nova funcionalidade.|
+|Cobertura de código.|Porcentagem de linhas de código testada.|Mínimo de 70%.|Após qualquer adição de código novo na raiz do projeto.|
 
 ### As soluções foram implantadas?
 
