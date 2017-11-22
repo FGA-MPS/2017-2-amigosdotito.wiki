@@ -77,7 +77,7 @@ Essa etapa é onde soluções são criadas e testadas utilizando de técnicas va
 |Falta de adesão ao processo. |Time, juntamente com o gerente, criar medidas de engajamento para motivar o time a aderir ao processo. Entrar em acordo com o CEO/Cliente e gerente para que o time tenha momentos para lidar com mudanças de requisitos e validação de funcionalidades.|
 |Sem metodologia definida.|Definir uma metodologia híbrida que se ajuste as necessidades da _StartUp_. Uma sujestão é a utilização do _Lean StartUp_ juntamente com características do _Scrum_ para gerencia.|
 | Prazos curtos de entrega. | Melhorar o planejamento do tempo de cada projeto. |
-| Pouca verba. | Conseguir mais investidores, alocar um membro da equipe para liderar a gerência de riscos. | 
+| Pouca verba. | Alocar um membro da equipe para liderar a gerência de riscos, ter uma ou mais pessoas pra gerir as economias da empresa. | 
 | Mudança de necessidade do mercado. | Realizar um estudo mais profundo e encontrar os pontos de convergência dentro dos possíveis clientes para minimizar o impacto das mudanças. |
 
 
@@ -86,6 +86,16 @@ Essa etapa é onde soluções são criadas e testadas utilizando de técnicas va
 <p align="justify">&emsp;&emsp;Segundo trabalhos na área <a href="#referencias">[1, 2, 3]</a>, um gerente de projeto é de suma importância para a sobrevência de uma empresa e sua vantagem competitiva no mercado. Para o contexto proposto a importância de um gerente de projeto está mais ligada com em organizar e direcionar a equipe para seguir um processo de desenvolvimento de software a ser proposto, focado mais em dar suporte ao time para solucionar as causas identificadas.</p>
 
 ### Como vamos verificar as soluções em ação?
+
+<p align="justify">&emsp;&emsp;Para a verificação das soluções implantadas foi acordado que a equipe de melhoria estaria presente periodicamente para coletar as métricas propostas e acompanhar o desenvolvimento da organização. Para elucidar melhor tal proposta criou-se a tabela abaixo para explicar cada métrica e como será feito o procedimento de coleta e acompanhamento para cada.</p>
+
+|Métrica|Descrição|Indicadores|Periodicidade|
+|:-----:|:--------|:----------|:-----------:|
+| Alocação de gerente. | Contratação de gerente de projetos com experiência de mercado. | "Bom" para gerente alocado; "Ruim" para gerente não alocado. | Uma semana após a implementação da proposta de melhoria. | 
+|Volume de trabalho por hora de cada dev.|Volume baseado no tamanho da issue que cada dev está trabalhando e nas quantidades de diferentes issues que ele trabalha.| |A cada semana.|
+| Mudança de necessidade de mercado. | Interrupção de um projeto baseado na mudança de foco e/ou prioridades do CEO. | "Bom" se não houver mudanças até a conclusão do projeto; "Ruim" se houver abandono de um projeto já iniciado para começar um novo. |  |    
+
+
 
 ### As soluções foram implantadas?
 

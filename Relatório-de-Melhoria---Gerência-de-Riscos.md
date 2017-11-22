@@ -66,8 +66,10 @@
 ### Quais são as causas deste problema?
 <p align="justify">&emsp;&emsp;Para encontrar a causa raiz do problema central e ter uma forma que comprove a veracidade desta análise, primeiro levantamos todas as possíveis causas que influenciaram para originar o problema, para tal atividade utilizamos como ferramenta de análise o Diagrama <i>Fishbone</i>, elucidado logo abaixo:</i>
 
-![Diagrama Ishikawa Riscos]()
-<center>Diagrama de Ishikawa/Fishbone para o problema de Riscos</center></br>
+![Diagrama Ishikawa Gerência de Riscos](img/fishbone-riscos.png)
+<center>Diagrama de Ishikawa/Fishbone para o problema Gerência de Riscos.</center>
+
+Causa Raiz: **Falta de gerente de riscos**.
 
 ### Onde devemos focar nosso esforço?
 
