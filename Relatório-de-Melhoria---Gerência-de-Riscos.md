@@ -83,8 +83,12 @@ Causa Raiz: **Falta de gerente de riscos**.
 
 | Causa | Ação |
 |:-----:|:----:|
+| Falta de gerente de riscos | Alocar recursos humanos para ficarem responsáveis para gerenciar os riscos |
+| Falta de gerente de projeto | Alocar recursos humanos para ficarem responsáveis para gerenciar os riscos |
 
-Para visualizar melhor tais soluções propostas, criou-se um modelo _TO-BE_, onde exemplifica um processo que encaixe as soluções propostas.
+<p align="jusfity">&emsp;&emsp;Os demais problemas dentro da causa e efeito podem ser solucionados mediante ao controle das duas causas mostradas acima. É possível identificar a importância da correta gestão dessas duas áreas, visto que minimizam massivamente as possíveis ameaças para a empresa e seus projetos.</p>
+
+<p align="justify">&emsp;&emsp;Para visualizar melhor tais soluções propostas, criou-se um modelo _TO-BE_, onde exemplifica um processo que encaixe as soluções propostas.</p>
 
 ![Processo TO-BE Riscos](img/processo-riscos.png)
 <center>Processo <i>TO-BE</i> proposto.</center>
