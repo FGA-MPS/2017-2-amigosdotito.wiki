@@ -7,11 +7,12 @@
 
 # Relatórios de Melhoria
 
-- [Solução Técnica](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Solu%C3%A7%C3%A3o-T%C3%A9cnica)
-
  - [Gerência de Projeto](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Ger%C3%AAncia-de-Projeto)
-
+ - [Gerência de Requisitos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria-Requisitos)
  - [Gerência de Riscos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Ger%C3%AAncia-de-Riscos)
+ - [Solução Técnica](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Solu%C3%A7%C3%A3o-T%C3%A9cnica)
+ - [Ver & Val](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria----Ver-&-Val)
+
 # Gerência de Requisitos
 **Definir**
 - [Gerência Interna de Requisitos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Gerencia-requisitos)
@@ -23,15 +24,11 @@
 **Definir**
 - [Plano de Gerência de Projeto](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Ger%C3%AAncia-de-Projeto)
 
-- [Processo](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Gerenciamento-de-Projeto)
-
 # Gerência de Riscos
-
 **Definir**
 - [Plano de Gerência de Riscos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Ger%C3%AAncia-de-Riscos)
 
 # Soluções Técnicas
-
 **Medir**
 - [Mapeamento dos problemas](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Mapeamento-dos-Problemas-Solu%C3%A7%C3%A3o-t%C3%A9cnica)
 - [Plano de Coleta](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Plano-de-Coleta)
