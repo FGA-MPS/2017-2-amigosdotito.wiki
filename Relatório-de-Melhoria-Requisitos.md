@@ -43,15 +43,22 @@ O objetivo principal nesta fase é coletar dados pertinentes ao escopo do proble
 
 ### Quais dados estão disponíveis?
 
+Não há controle ou coleta de métricas por parte da organização, mas a equipe de desenvolvimento se predispôs a coletar os valores e passar para a equipe de melhoria. Como era uma métrica simples de ser coletada, foi um trabalho feito de forma rápida e sem complicações. 
+
+
 ### O dado é preciso?
-Não há controle ou coleta de métricas por parte da organização, mas a equipe de desenvolvimento se predispôs a coletar os valores e passar para a equipe de melhoria. Assim, os dados coletados foram suficientes para fazer as medições e realizar as análises.
+
+Não podemos dizer que os dados são 100% precisos, pois foi coletado de forma manual pelos desenvolvedores. Apesar disso, para diminuir a chance de erros, o processo foi feito repetidas vezes para se ter a maior precisão. Assim, os dados coletados foram suficientes para fazer as medições e realizar as análises.
 
 ### Que gráficos podemos fazer?
 
-Para a Gerência de Requisitos, foi possível coletar os dados da métrica juntamente com os stakeholders da _StartUp_ para apenas um determinado software, que é o "Peticionador". Com isso, foi criado um gráfico referentes à métrica relacionada aos requisitos do projeto.
+Para as métricas relacionadas à Gerência de Requisitos, foi possível coletar os dados da métrica juntamente com os stakeholders da _StartUp_ em dois softwares desenvolvidos, que são o "Dra. Luzia" e o "Nomos". Com isso, foi gerado dois gráficos referentes à métrica de Estabilidade dos Requisitos.
 
-![Tempo de integração](img/meta-chart.jpeg)
-<center>Quantidade de Requisitos do <i>software</i> "Peticionador"</center></br>
+![Quantidade de Requisitos Peticionador](img/meta-chart.jpeg)
+<center>Quantidade de Requisitos do <i>software</i> "Dra. Luzia"</center></br>
+
+![Quantidade de Requisitos Dra Luzia](img/meta-chart-2.jpeg)
+<center>Quantidade de Requisitos do <i>software</i> "Nomos"</center></br>
 
 # Analisar
 
@@ -64,14 +71,21 @@ Para a Gerência de Requisitos, foi possível coletar os dados da métrica junta
 ![fishbone](./Fishbone_Requisitos.jpg)
 
 <p align="justify">Diagrama de Ishikawa/Fishbone para o problema de Ver. & Val.</p>
-<p align="justify">Causa Raiz: <b>Time de Desenvolvimento sobrecarregado com tarefas relacioandas a Gerência de Requisitos</b>.</p>
+<p align="justify">Causa Raiz: <b>Volatilidade do Escopo</b>.</p>
 
 ### Onde devemos focar nosso esforço?
 ### Quais pistas foram encontradas?
 
 # Propor Melhorias
 
-### Do we have the right solutions?
-### How will we verify the solutions work?
-### Have the solutions been piloted?
-### Have we reduced variation?
+Utilizando o Diagrama de Ishikawa como referência, foram consideradas as principais causas e propostas medidas para tentar minimizar as mesmas. Essas medidas podem ser observadas na tabela abaixo.
+
+|Causa|Ação|
+|:--:|:--:|
+|Abstração Individual da Informação|Compartilhar entre os integrantes da equipe as informações relevantes para o desenvolvimento, desde a fase inicial de elicitação informal|
+|Retrabalho|Criar um processo de Engenharia de Requisitos bem definido, para que as informações sejam devidamente divididas e estruturadas em requisitos bem feitos e que sejam rastreáveis. Além disso, trabalhar em conjunto com a Gerência de Mudanças, para que os impactos e incidentes sejam mínimos e não prejudiquem o andamento do projeto |
+|Falta de Rastreabilidade dos Requisitos|Para o correto gerenciamento dos requisitos, deve-se definir uma estratégia de rastreabilidade, atribuindo uma via de mão dupla para as dependências dos requisitos, para obter a visão de produtos gerados e requisitos precursores|
+|Volatilidade dos Requisitos||
+
+Com isso, foi elaborado um modelo **TO-BE** para representar de forma visual as ações de melhorias propostas.
+
