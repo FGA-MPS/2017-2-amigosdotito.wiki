@@ -12,7 +12,7 @@
 
 <p align="justify">Para responder a questão citada, foi modelado, junto com a empresa, um esboço do processo **As-Is**, onde foram mapeados alguns problemas presentes.</p>
 
-![as-is](img/as-is-requisitos.jpg)
+![as-is](img/requisitos-as-is.jpg)
 Fonte: Autoral
 
 <p align="justify">O processo inicia-se com uma entrevista informal com o cliente e segue com uma elicitação, também informal, feita apenas pelo entrevistador. Durante a fase de elicitação pode haver ou não funcionalidades novas, alterando o escopo do projeto.</p>
