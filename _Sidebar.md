@@ -7,9 +7,9 @@
 
 # Relatórios de Melhoria
 
- - [Gerência de Requisitos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria-Requisitos)
-
  - [Gerência de Projeto](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Ger%C3%AAncia-de-Projeto)
+
+ - [Gerência de Requisitos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria-Requisitos)
 
  - [Gerência de Riscos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Ger%C3%AAncia-de-Riscos)
 
