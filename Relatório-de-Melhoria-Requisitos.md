@@ -11,6 +11,13 @@ O problema principal da organização relacionado à Engenharia de Requisitos é
 ### Qual o escopo?
 
 Para responder a questão citada, foi modelado, junto com a empresa, um esboço do processo **As-Is**, onde foram mapeados alguns problemas presentes.
+
+![as-is](img/as-is-requisitos.jpg)
+Fonte: Autoral
+
+O processo inicia-se com uma entrevista informal com o cliente e segue com uma elicitação, também informal, feita apenas pelo entrevistador. Durante a fase de elicitação pode haver ou não funcionalidades novas, alterando o escopo do projeto.
+Após esssa elicitação os requisitos são passados para a equipe de desenvolviemnto que as priorizam, de forma informal, e em seguida as implementam. Após isso que é checado com o cliente se existe uma necessidade de alteração e o processo pode voltar para a implementação, caso haja alterações, ou se encerrar.
+
 ### Quais as métricas importantes?
 
 
