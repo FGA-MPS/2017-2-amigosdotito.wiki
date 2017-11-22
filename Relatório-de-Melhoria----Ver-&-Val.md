@@ -129,6 +129,9 @@ Para visualizar melhor tais soluções propostas, criou-se um modelo _TO-BE_, on
 |Tempo de integração de uma funcionalidade.|Tempo contado a partir do momento da funcionalidade dada como encerrada.|Até 48 horas (bom); Até 120 horas (regular); Mais de 120 horas (ruim).|Após a aceitação de cada nova funcionalidade.|
 |Cobertura de código.|Porcentagem de linhas de código testada.|Mínimo de 70%.|Após qualquer adição de código novo na raiz do projeto.|
 
+<p align="justify">&emsp;&emsp;Dessa forma, tais atividades serão executadas, pelo time de melhoria, em um processo em que primeiramente as medições seram realizadas e então um relatório será confeccionado e caso não haja mudanças positivas significativas, o time de melhoria irá então analisar as melhorias propostas e ajusta-las, renovando o processo <i>TO-BE</i>. Caso contrário, caso haja mudanças positivas significativas, o time irá entregar o relatório e métricas a organização para análise interna deles.</p>
+
+
 ### As soluções foram implantadas?
 
 <p align="justify">&emsp;&emsp;As soluções não foram implantadas devido ao momento crítico que a organização vive hoje. Ela esta enfrentando uma competição no mercado em que deve demonstrar capacidade de desenvolvimento em pouco tempo. Devido a esse fato, ela não se mostrou aberta a modificar, ou implantar soluções em seu atual processo, já que isso poderia causar uma quebra de cultura ou quebra de ritmo do time. Portanto a organização optou por não adotar as soluções de pronto e esperar por um momento mais calma.</p>
