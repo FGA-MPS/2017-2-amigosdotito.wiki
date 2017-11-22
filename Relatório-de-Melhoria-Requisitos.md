@@ -6,13 +6,13 @@
 
 ### Qual o problema?
 
-<p align="justify">O problema principal da organização relacionado à Engenharia de Requisitos é **O Time de Desenvolvimento sobrecarregado com tarefas relacionadas à Gerência de Projeto**. Dentro da Startup, como os requisitos são muito voláteis e instáveis, e por não haver uma gerência de requisitos, os desenvolvedores perdem muito tempo com a abstração de informações, onde poderiam estar produzindo em suas área específica.</p>
+<p align="justify">O problema principal da organização relacionado à Engenharia de Requisitos é <b>O Time de Desenvolvimento sobrecarregado com tarefas relacionadas à Gerência de Projeto</b>. Dentro da Startup, como os requisitos são muito voláteis e instáveis, e por não haver uma gerência de requisitos, os desenvolvedores perdem muito tempo com a abstração de informações, onde poderiam estar produzindo em suas área específica.</p>
 
 ### Qual o escopo?
 
-<p align="justify">Para responder a questão citada, foi modelado, junto com a empresa, um esboço do processo **As-Is**, onde foram mapeados alguns problemas presentes.</p>
+<p align="justify">Para responder a questão citada, foi modelado, junto com a empresa, um esboço do processo <b>As-Is</b>, onde foram mapeados alguns problemas presentes.</p>
 
-![as-is](img/requisitos-as-is.jpg)
+![as-is](img/diagrama-requirements-as-is.jpg)
 Fonte: Autoral
 
 <p align="justify">O processo inicia-se com uma entrevista informal com o cliente e segue com uma elicitação, também informal, feita apenas pelo entrevistador. Durante a fase de elicitação pode haver ou não funcionalidades novas, alterando o escopo do projeto.</p>
@@ -64,7 +64,7 @@ Para a Gerência de Requisitos, foi possível coletar os dados da métrica junta
 ![fishbone](./Fishbone_Requisitos.jpg)
 
 <p align="justify">Diagrama de Ishikawa/Fishbone para o problema de Ver. & Val.</p>
-<p align="justify">Causa Raiz: **Time de Desenvolvimento sobrecarregado com tarefas rrelacioandas a gerência**.</p>
+<p align="justify">Causa Raiz: <b>Time de Desenvolvimento sobrecarregado com tarefas relacioandas a Gerência de Requisitos</b>.</p>
 
 ### Onde devemos focar nosso esforço?
 ### Quais pistas foram encontradas?
