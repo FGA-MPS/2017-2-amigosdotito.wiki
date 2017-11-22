@@ -12,6 +12,7 @@
  - [Gerência de Projeto](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Ger%C3%AAncia-de-Projeto)
 
  - [Gerência de Riscos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria---Ger%C3%AAncia-de-Riscos)
+ - [Gerência ed Requisitos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Relat%C3%B3rio-de-Melhoria-Requisitos)
 # Gerência de Requisitos
 **Definir**
 - [Gerência Interna de Requisitos](https://github.com/FGA-MPS/2017-2-amigosdotito/wiki/Gerencia-requisitos)
