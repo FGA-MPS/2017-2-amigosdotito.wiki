@@ -27,7 +27,7 @@
  * Defina os requisitos do cliente:
    <p align="justify"> &emsp;&emsp; Entrar em contato com o cliente, tanto interno quanto externo, para entender melhor os requisitos do processo. Após a entrevista o time deve traduzir as informações em requisitos mensuráveis que vão dar ao time uma ideia de como melhorar o processo ou solucionar o problema.</p>
 
-#### Medir:
+#### Mensurar:
  * <b>Objetivo</b>: mepear o problema atual.
 
  #### Passo-a-passo:
