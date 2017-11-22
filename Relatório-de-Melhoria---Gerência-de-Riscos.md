@@ -69,12 +69,13 @@
 ![Diagrama Ishikawa Gerência de Riscos](img/fishbone-riscos.png)
 <center>Diagrama de Ishikawa/Fishbone para o problema Gerência de Riscos.</center>
 
+
 Causa Raiz: **Falta de gerente de riscos**.
 
 ### Onde devemos focar nosso esforço?
 
 ### Quais pistas foram encontradas?
-<p align="justify">&emsp;&emsp;Dentre as cusas e os riscos identificados na empresa, o principal problema que afeta diretamente a Gerência de Riscos é a correta gerência de Projetos, visto que, diante dos diversos problemas encontrados que ocasionam o problema na falta de gerência de risco estão diretamente associados à gestão de projetos em geral.</p>
+<p align="justify">&emsp;&emsp;Dentre as causas e os riscos identificados na empresa, o principal problema que afeta diretamente a Gerência de Riscos é a correta gerência de Projetos, visto que, diante dos diversos problemas encontrados que ocasionam o problema na falta de gerência de risco estão diretamente associados à gestão de projetos em geral.</p>
 
 # Propor Melhorias
 <p align="justify">&emsp;&emsp;Essa etapa consistem em propor melhorias ou possíveis soluções para mitigar o presente problema relatado, relacionado à Gerência de Riscos.</p>
@@ -84,7 +85,7 @@ Causa Raiz: **Falta de gerente de riscos**.
 | Causa | Ação |
 |:-----:|:----:|
 | Falta de gerente de riscos | Alocar recursos humanos para ficarem responsáveis para gerenciar os riscos |
-| Falta de gerente de projeto | Alocar recursos humanos para ficarem responsáveis para gerenciar os riscos |
+| Falta de gerente de projeto | Alocar recursos humanos para gerenciar a equipe |
 
 <p align="jusfity">&emsp;&emsp;Os demais problemas dentro da causa e efeito podem ser solucionados mediante ao controle das duas causas mostradas acima. É possível identificar a importância da correta gestão dessas duas áreas, visto que minimizam massivamente as possíveis ameaças para a empresa e seus projetos.</p>
 
@@ -100,6 +101,14 @@ Causa Raiz: **Falta de gerente de riscos**.
 A necessidade de um projeto gerenciado, no que diz respeito aos riscos, é de extrema importância e viu-se essa importância em conversa com os desenvolvedores da mesma. Permanecer em um mercado competitivo e em um ambiente de <i>Startup</i> o qual se encontra a Legal Labs, ter um correto controle dos riscos para a empresa é de extrema importância para se manter a frente dos concorrentes e aumentar os níveis de competitividade da empresa, o qual tenta-se preparar a empresa para lidar corretamente com eventuais imprevistos que ocorrem na área de negócios e em um mercado tão instável que é o meio jurídico.</p>
 
 ### Como vamos verificar as soluções em ação?
+
+<p align="justify">&emsp;&emsp;Para verificar as soluções em ação a equipe deve coletar algumas informações relevantes para a avaliação da mesma: identificar a recorrência de surgimento de novos riscos; identificar o impacto da aplicação das mudanças; identificar a minimização dos riscos por meio do gerente de riscos.</p>
+
+|Métrica|Descrição|Indicadores|Periodicidade|
+|:-----:|:--------|:----------|:-----------:|
+| Surgimento de novos riscos. | Identificar a recorrência de surgimento de novos riscos. | "Bom" se não houver novos riscos; "Ruim" se houver riscos. | A cada semana. | 
+|Surgimento de mudanças no projeto.|Identificar o impacto da aplicação das mudanças.| "Bom" se não houver impacto; "Médio" se o impacto for controlado. "Ruim" se o impacto não for controlado | A cada semana.|
+| Quantidade de riscos. | Identificar a minimização dos riscos por meio do gerente de riscos. | "Bom" para 0 riscos; "Médio" entre 1 e 3; "Ruim" para mais de 3 riscos. | A cada semana |
 
 ### As soluções foram implantadas?
 
